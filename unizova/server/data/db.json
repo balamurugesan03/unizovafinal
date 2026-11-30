@@ -1,0 +1,2457 @@
+{
+  "content": {
+    "settings": {
+      "siteName": "Unizova Technologies",
+      "logo": "/images/logo-white.png",
+      "footerLogo": "/images/logo-white.png",
+      "favicon": "/images/favicon.png",
+      "phone": "+91 7902563201",
+      "email": "info@unizova.com",
+      "sidebarTitle": "Your Digital Growth Partner",
+      "sidebarText": "Unizova Technologies is a dynamic digital agency specializing in Web Design & Development, Mobile App Development, and Digital Marketing. We empower businesses to build a strong online presence with creative design, robust technology, and result-driven marketing strategies.",
+      "socials": [
+        {
+          "id": "c9587f3a-408d-45f4-9a9e-f5a4867c0dd4",
+          "name": "Facebook",
+          "icon": "facebook",
+          "url": "https://www.facebook.com/people/Unixweb/61575742286229/"
+        },
+        {
+          "id": "012d9b9e-6087-41e7-bdf7-61f88e5f1f95",
+          "name": "Instagram",
+          "icon": "instagram",
+          "url": "https://www.instagram.com/unix_web/"
+        }
+      ],
+      "footerOfficeTitle": "Office",
+      "newsletterTitle": "Newsletter",
+      "newsletterText": "Sign Up to our Newsletter to get the latest news and offers.",
+      "footerMarquee": "Unizova Technologies",
+      "copyright": "2026 © Unizova Technologies. All Right Reserved.",
+      "followText": "Follow us on",
+      "seo": {
+        "siteUrl": "",
+        "defaultOgImage": "/images/banner/banner-01/banner-img-1.jpg",
+        "locale": "en_IN",
+        "twitterHandle": "",
+        "googleVerification": "",
+        "bingVerification": "",
+        "gaId": "",
+        "noindexSite": false,
+        "robotsExtra": "",
+        "businessType": "ProfessionalService",
+        "businessDescription": "Unizova Technologies is a dynamic digital agency specializing in Web Design & Development, Mobile App Development, and Digital Marketing. We empower businesses to build a strong online presence with creative design, robust technology, and result-driven marketing strategies.",
+        "areaServed": "Kerala, India",
+        "priceRange": "",
+        "latitude": "",
+        "longitude": "",
+        "address": {
+          "street": "",
+          "locality": "",
+          "region": "Kerala",
+          "postalCode": "",
+          "country": "IN"
+        },
+        "redirects": []
+      }
+    },
+    "navigation": {
+      "menu": [
+        {
+          "id": "f3a575f8-ad97-40cf-93f6-464a5d4b3b0f",
+          "label": "Home",
+          "link": "/",
+          "type": "link"
+        },
+        {
+          "id": "0e5388a0-ea00-4124-8c32-d6144bb331f9",
+          "label": "About Us",
+          "link": "/about-us",
+          "type": "link"
+        },
+        {
+          "id": "e9289c35-56a7-42f8-a419-cddf9deb1b7d",
+          "label": "Services",
+          "link": "",
+          "type": "mega"
+        },
+        {
+          "id": "5216492c-7eeb-4882-81df-38719fc1c575",
+          "label": "Our Works",
+          "link": "#",
+          "type": "link"
+        },
+        {
+          "id": "ea08e813-6db7-4ca2-ace8-16e0df4fa688",
+          "label": "Solutions",
+          "link": "#",
+          "type": "link"
+        },
+        {
+          "id": "14899912-1910-4f27-a187-d94bba5fa069",
+          "label": "Industries",
+          "link": "/industries",
+          "type": "link"
+        },
+        {
+          "id": "3aa8823c-1fcc-4035-94cc-8b4e2079240c",
+          "label": "Contact Us",
+          "link": "/contact-us",
+          "type": "link"
+        }
+      ],
+      "megaMenu": [
+        {
+          "id": "d2e0848e-3acb-49d7-8bee-817e1d4d97e5",
+          "title": "Digital Experience",
+          "links": [
+            {
+              "id": "a22021b5-631b-45a6-aba8-249c1ebbdde2",
+              "label": "Website Designing",
+              "link": "/web-designing-company-in-kerala"
+            },
+            {
+              "id": "fd66c011-0653-4d6e-9ff1-559473b03899",
+              "label": "App Development",
+              "link": "/mobile-app-development-company-kerala"
+            },
+            {
+              "id": "b286debb-a76d-43c2-baee-acc34e2fe0b2",
+              "label": "E-Commerce",
+              "link": "/ecommerce-development-company-in-kerala"
+            },
+            {
+              "id": "d70f96bb-84f3-420d-952b-74807e2a692a",
+              "label": "Website Development",
+              "link": "/web-development-company-in-kerala"
+            }
+          ]
+        },
+        {
+          "id": "e197c975-06b6-4f9c-bc25-174b335909e0",
+          "title": "Enterprise Software",
+          "links": [
+            {
+              "id": "e8877bf4-d019-4356-ac78-a9ccf0c938c1",
+              "label": "HRMS & Payroll",
+              "link": "/hrm-software-company-in-kerala"
+            },
+            {
+              "id": "4c4dad54-456c-4237-b482-a476b54613a4",
+              "label": "CRM",
+              "link": "/crm-software-company-in-kerala"
+            },
+            {
+              "id": "e1d5c51b-2e18-4518-b2cd-efb0808aff2e",
+              "label": "ERP Development",
+              "link": "/erp-software-company-in-kerala"
+            },
+            {
+              "id": "1ea2d1c2-754c-4eaa-8aaf-f3949dff4b1e",
+              "label": "Custom Software",
+              "link": "/custom-software-company-in-kerala"
+            }
+          ]
+        },
+        {
+          "id": "37c97cbd-a0f6-46f1-ae46-1c7a0c8d67d8",
+          "title": "Digital Growth",
+          "links": [
+            {
+              "id": "181a1ec3-28d6-4600-a6b0-275053145004",
+              "label": "Content Marketing",
+              "link": "/content-marketing-company-in-kerala"
+            },
+            {
+              "id": "2e967366-f2fc-47a3-86d0-9a15b2e28ab5",
+              "label": "Performance Marketing",
+              "link": "/performance-marketing-company-in-kerala"
+            },
+            {
+              "id": "66aaf476-e94f-4fc7-8564-b1828b08215c",
+              "label": "SEO",
+              "link": "/seo-company-in-kerala"
+            },
+            {
+              "id": "3cd80d76-bca2-4545-8b77-2de6115979ac",
+              "label": "Digital Marketing",
+              "link": "/digital-marketing-company-in-kerala"
+            }
+          ]
+        },
+        {
+          "id": "d8634013-a6a2-4aec-a9fd-2114124d2c8a",
+          "title": "Branding",
+          "links": [
+            {
+              "id": "97a22abb-4615-404d-8484-ae560cd33df9",
+              "label": "Logo Branding",
+              "link": "/logo-branding-company-kerala"
+            },
+            {
+              "id": "cc777309-e9b1-483b-b324-6e18902350ad",
+              "label": "Graphic Designing",
+              "link": "/graphic-designing-company-kerala"
+            },
+            {
+              "id": "d0015195-fac0-4ac3-9dbd-5a3736fedbe2",
+              "label": "Package Designing",
+              "link": "/package-designing"
+            }
+          ]
+        }
+      ],
+      "footerLinksTitle": "Quick Links",
+      "footerLinks": [
+        {
+          "id": "75cb34b4-9fcf-4337-8c7e-3b7117c4fc70",
+          "label": "Home",
+          "link": "/"
+        },
+        {
+          "id": "e068cfe9-44b8-41d7-a4e5-948ec8a57bf4",
+          "label": "About Us",
+          "link": "/about-us"
+        },
+        {
+          "id": "9bd853c3-77ba-4583-9ff0-04358ac4fd61",
+          "label": "Industries",
+          "link": "/industries"
+        },
+        {
+          "id": "1cbb4fee-887e-499a-9957-ce2ea2388eec",
+          "label": "Services",
+          "link": "/web-designing-company-in-kerala"
+        },
+        {
+          "id": "f60538f4-73fe-4986-bcf1-a1d67311222a",
+          "label": "Contact Us",
+          "link": "/contact-us"
+        },
+        {
+          "id": "7f26a6eb-ba13-4a15-9556-b0f85cf912c9",
+          "label": "Careers",
+          "link": "#"
+        }
+      ]
+    },
+    "home": {
+      "seo": {
+        "title": "Web Design & Digital Marketing Company in Kerala | Unizova",
+        "description": "Unizova Technologies is a Kerala web design, app development and digital marketing company building fast websites, custom software and growth campaigns.",
+        "keywords": "web design company kerala, digital marketing kerala, app development kerala, software company kerala"
+      },
+      "hero": {
+        "title": "A digital transformation company you can trust",
+        "buttonText": "Let's Get Started",
+        "buttonLink": "/contact-us",
+        "showPhone": true,
+        "images": [
+          {
+            "id": "07801c04-7410-4e94-88ce-c8486c0a4086",
+            "image": "/images/banner/banner-01/banner-img-1.jpg"
+          },
+          {
+            "id": "8ea7286d-8f26-4e68-bc5a-cfc9f3c3e1b0",
+            "image": "/images/banner/banner-01/banner-img-2.jpg"
+          }
+        ]
+      },
+      "marquee": [
+        {
+          "id": "d5ae496c-ad50-4c1f-b7f3-9bc947d017df",
+          "text": "Digital Agency"
+        },
+        {
+          "id": "56ce7830-cb02-4db1-b801-36ecba6ef9a2",
+          "text": "UI/UX Design"
+        },
+        {
+          "id": "4f41ac2f-5e6f-467d-8139-d31d884368e0",
+          "text": "Development"
+        },
+        {
+          "id": "444b8fee-af34-4101-9bf4-a7d2967f4d4c",
+          "text": "Data Analysis"
+        },
+        {
+          "id": "cb5259a3-b6ee-43e7-a9ce-8b119f80ae4c",
+          "text": "Digital Marketing"
+        }
+      ],
+      "about": {
+        "subTitle": "[ About Us ]",
+        "title": "Creative Partner In Digital Transformation",
+        "text": "Unizova Technologies is a technology and digital solutions company focused on building intelligent, scalable, and impactful digital products for modern businesses. From AI-powered software products and custom platforms to web applications, mobile experiences, and digital growth solutions, we work at the intersection of technology, creativity, and business.",
+        "buttonText": "Know More",
+        "buttonLink": "/about-us",
+        "image": "/images/about/about-01.png",
+        "counters": [
+          {
+            "id": "12808783-9961-4efe-98a9-710008dd19e3",
+            "value": 800,
+            "suffix": "+",
+            "label": "Business Peoples"
+          },
+          {
+            "id": "1359dccd-4840-4432-8a16-683fc22d6e3e",
+            "value": 100,
+            "suffix": "%",
+            "label": "Customer Satisfaction"
+          }
+        ]
+      },
+      "services": {
+        "subTitle": "[ Our Services ]",
+        "title": "Our Marketing Services",
+        "items": [
+          {
+            "id": "f7aad518-bd33-4073-a868-078a6255db46",
+            "title": "Branding",
+            "description": "Our branding solutions give your business a distinct identity, a voice people remember, and a look that stands out in every crowd.",
+            "icon": "/images/service/icon/colored-icon/marketing_strategy.svg",
+            "hoverIcon": "/images/service/icon/marketing_strategy.svg",
+            "link": "/branding-company-kerala"
+          },
+          {
+            "id": "c29e04af-880b-43ed-ab32-57f2a4edecc0",
+            "title": "Web Design & Development",
+            "description": "We create high-performance, visually compelling, and conversion-focused websites that turn digital presence into business growth.",
+            "icon": "/images/service/icon/colored-icon/marketing_strategy.svg",
+            "hoverIcon": "/images/service/icon/marketing_strategy.svg",
+            "link": "/web-designing-company-in-kerala"
+          },
+          {
+            "id": "1b92defa-2dc2-40b4-aef3-b4e66f3d7f68",
+            "title": "Enterprise Software",
+            "description": "We simplify business operations with smart automation, AI-powered workflows, and seamless system integrations.",
+            "icon": "/images/service/icon/colored-icon/marketing_strategy.svg",
+            "hoverIcon": "/images/service/icon/marketing_strategy.svg",
+            "link": "#"
+          },
+          {
+            "id": "7ebe0b22-0e46-4352-be68-5068131e6c43",
+            "title": "App Design & Development",
+            "description": "We design and develop intuitive, high-performance mobile apps that turn ideas into seamless digital experiences.",
+            "icon": "/images/service/icon/colored-icon/marketing_strategy.svg",
+            "hoverIcon": "/images/service/icon/marketing_strategy.svg",
+            "link": "/mobile-app-development-company-kerala"
+          },
+          {
+            "id": "31bb067d-7fd5-48f3-9e7c-76d4690ad457",
+            "title": "Digital Growth",
+            "description": "Our expert team crafts powerful, performance-driven campaigns that grab attention, build trust, and drive results across every digital platform.",
+            "icon": "/images/service/icon/colored-icon/marketing_strategy.svg",
+            "hoverIcon": "/images/service/icon/marketing_strategy.svg",
+            "link": "/digital-marketing-company-in-kerala"
+          },
+          {
+            "id": "2c9b5288-8373-470f-a675-7d09e6d58a7e",
+            "title": "Marketing Automation",
+            "description": "Automate your marketing with smart workflows, personalized communication, and AI-powered tools that keep your audience engaged.",
+            "icon": "/images/service/icon/colored-icon/marketing_strategy.svg",
+            "hoverIcon": "/images/service/icon/marketing_strategy.svg",
+            "link": "#"
+          }
+        ]
+      },
+      "showTestimonials": true,
+      "contact": {
+        "subTitle": "[ Get in Touch ]",
+        "title": "Have questions? We are always to help you questions!",
+        "text": "Looking to kickstart your next digital project? As a web designing company in Kerala, Unizova Technologies is here to help—whether you need a stunning website, a powerful mobile app, or a results-driven digital marketing strategy",
+        "formTitle": "How May We Help You!",
+        "formText": "Please fill out the form below with your details and message, and our team will get back to you as soon as possible."
+      },
+      "showClients": true
+    },
+    "about": {
+      "seo": {
+        "title": "About Unizova Technologies | Digital Agency in Kerala",
+        "description": "Meet Unizova Technologies, a Kerala company combining AI, software engineering, design and digital strategy to build technology that grows businesses.",
+        "keywords": "about unizova technologies, it company kerala, digital agency kerala"
+      },
+      "banner": {
+        "title": "About Us",
+        "description": "Unizova Technologies is a technology and digital solutions company focused on building intelligent, scalable, and impactful digital products for modern businesses.",
+        "image": "/images/banner/inner-header/unix-web-solutions-about-us.jpg"
+      },
+      "intro": {
+        "subTitle": "[ About Us ]",
+        "title": "Trusted Web Design, App Development & Digital Marketing Company in Kerala",
+        "paragraphs": [
+          {
+            "id": "7797cfcb-3be9-488d-874a-1cb0ea2f504b",
+            "text": "Unizova Technologies is a technology company building intelligent digital products and experiences for the modern world."
+          },
+          {
+            "id": "dc2afe04-2baa-41f2-911f-1a90b6776c87",
+            "text": "We bring together artificial intelligence, software engineering, product design, and digital strategy to help businesses transform ideas into technology that creates real-world impact."
+          },
+          {
+            "id": "d1d6650d-79d0-47ae-a800-78bf18123f20",
+            "text": "From AI-powered software products and custom platforms to web applications, mobile experiences, and digital growth solutions, we work at the intersection of technology, creativity, and business."
+          },
+          {
+            "id": "b9287054-ab53-4e7d-8c57-7a5c16d17a70",
+            "text": "Our approach begins with understanding the business behind the technology. We work closely with our clients to identify opportunities, define the right strategy, design intuitive experiences, and engineer solutions that are built to evolve."
+          }
+        ],
+        "image": "/images/about/about-02.jpg",
+        "counters": [
+          {
+            "id": "8341baee-55f6-40b4-a694-255bc9dca9d4",
+            "value": 800,
+            "suffix": "+",
+            "label": "Business Peoples"
+          },
+          {
+            "id": "ac88d724-b027-4700-8c2c-bad3ba810d93",
+            "value": 100,
+            "suffix": "%",
+            "label": "Customer Satisfaction"
+          }
+        ]
+      },
+      "mission": {
+        "subTitle": "[ Mission And Vision ]",
+        "title": "Our Mission and Vision for Business Success",
+        "image": "/images/about/about-unizova-technologies.png",
+        "items": [
+          {
+            "id": "0d7b0705-7f22-4f62-914d-754639aa4298",
+            "icon": "/images/svg/vision.svg",
+            "title": "Company Vision",
+            "description": "To become a globally recognized technology company that builds intelligent products and digital solutions shaping the future of business."
+          },
+          {
+            "id": "4b4c7018-552c-4361-b99d-6e26e6f456ed",
+            "icon": "/images/svg/mission.svg",
+            "title": "Company Mission",
+            "description": "To empower businesses with innovative technology that makes them smarter, faster, more connected, and ready for what comes next."
+          },
+          {
+            "id": "efe455c8-1133-4217-b153-4caee372d414",
+            "icon": "/images/svg/support.svg",
+            "title": "Company Values",
+            "description": "At Unizova Technologies, we value innovation, quality, transparency, and a customer-first approach—delivering reliable digital solutions that drive real business growth."
+          }
+        ]
+      },
+      "showTestimonials": true,
+      "showClients": true
+    },
+    "industriesPage": {
+      "seo": {
+        "title": "Industries We Serve | Unizova Technologies, Kerala",
+        "description": "Websites, software and digital marketing for real estate, healthcare, travel, e-commerce, education, agriculture, manufacturing and HR firms in Kerala.",
+        "keywords": "industry software solutions kerala, real estate software, healthcare website, travel website kerala"
+      },
+      "banner": {
+        "title": "Innovation Across Industries",
+        "description": "We bring industry-specific knowledge and innovative technology together to create smart, scalable solutions that address unique business challenges. From emerging startups to established enterprises, we empower businesses across diverse industries through AI-powered software, digital solutions, and advanced technology",
+        "image": "/images/banner/inner-header/unix-web-solutions-branding.jpg"
+      },
+      "ctaText": "Would you like to learn more about our services and solutions?",
+      "ctaLinkText": "Contact Us",
+      "ctaLink": "/contact-us",
+      "showClients": true
+    },
+    "contactPage": {
+      "seo": {
+        "title": "Contact Unizova Technologies | Web & Software Company Kerala",
+        "description": "Talk to Unizova Technologies about your website, app, software or digital marketing project. Call +91 7902563201 or email info@unizova.com today.",
+        "keywords": "contact unizova, web design company contact kerala"
+      },
+      "subTitle": "[ Contact Us ]",
+      "title": "Contact Us for Support, Questions, or More Information",
+      "tagline": "We’d Love to Hear from You – Get in Touch",
+      "bgImage": "/images/about/bg-map.png",
+      "cards": [
+        {
+          "id": "5aa30b8d-76ae-4ab8-8ee1-72f07a601b4d",
+          "title": "India",
+          "lines": [
+            {
+              "id": "dd23cb0c-e442-4e60-a784-e3d67fa44014",
+              "text": "Dar Al Salam Building, Floor No - 10, Building no - 9, Abu Dhabi, UAE",
+              "link": ""
+            }
+          ]
+        },
+        {
+          "id": "01f02f04-f75d-4cdf-9c59-9d30a0e39b07",
+          "title": "Abu Dhabi",
+          "lines": [
+            {
+              "id": "26240437-eb7e-4430-81d9-465053492ad9",
+              "text": "Dar Al Salam Building, Floor No - 10, Building no - 9, Abu Dhabi, UAE",
+              "link": ""
+            }
+          ]
+        },
+        {
+          "id": "76275d05-0193-403e-abfd-5fb110c991bd",
+          "title": "Call Us",
+          "lines": [
+            {
+              "id": "ef9ca5a8-a9f2-4ba8-bffc-35171d7449a1",
+              "text": "+91 7902563201",
+              "link": "tel:+917902563201"
+            },
+            {
+              "id": "a0d07ca4-d7cc-4a2b-9ebd-438728dec500",
+              "text": "0506001543",
+              "link": "tel:0506001543"
+            }
+          ]
+        },
+        {
+          "id": "91736773-560e-411f-a9af-97ad834232e2",
+          "title": "Mail Us:",
+          "lines": [
+            {
+              "id": "17adbb1e-a7d7-4e2d-8e08-6ab0f661bc60",
+              "text": "info@unizova.com",
+              "link": "mailto:info@unizova.com"
+            }
+          ]
+        }
+      ],
+      "mapUrl": "https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d224773.4083498031!2d-0.3407809097159427!3d51.50553276094557!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x487604b900d26973%3A0x4291f3172409ea92!2slastminute.com%20London%20Eye!5e0!3m2!1sen!2sin!4v1735800132986!5m2!1sen!2sin",
+      "form": {
+        "subTitle": "[ Get in touch ]",
+        "title": "Send Message",
+        "text": "Please fill out the form below with your details and message, and our team will get back to you as soon as possible."
+      }
+    },
+    "reviews": {
+      "avatars": [
+        {
+          "id": "a9b9dafd-5c59-4831-bffe-15b8ea170f1a",
+          "image": "/images/avatar/01.jpg"
+        },
+        {
+          "id": "2e1421f3-d0c9-4df0-9f11-f9f9d8e415ee",
+          "image": "/images/avatar/02.jpg"
+        },
+        {
+          "id": "90562d67-b486-4c6f-828d-851ac47a3bb4",
+          "image": "/images/avatar/03.jpg"
+        }
+      ],
+      "reviewsCount": "800+",
+      "reviewsLabel": "Client Reviews",
+      "counterValue": 800,
+      "counterSuffix": "+",
+      "text": "Customers are Satisfied with the Technology Services.",
+      "clientsTitle": "Trusted By Businesses"
+    }
+  },
+  "collections": {
+    "services": [
+      {
+        "id": "de9219ff-147f-4d0c-a415-f4ed13e1f528",
+        "slug": "branding-company-kerala",
+        "order": 0,
+        "published": true,
+        "seo": {
+          "title": "Branding Company in Kerala | Brand Identity | Unizova",
+          "description": "Build a brand people remember. Unizova offers brand strategy, positioning, brand guidelines and digital branding for businesses across Kerala.",
+          "keywords": "branding company kerala, brand strategy kerala, brand identity design",
+          "noindex": false
+        },
+        "banner": {
+          "title": "Branding Solutions",
+          "description": "",
+          "image": "/images/banner/inner-header/unix-web-solutions-branding.jpg"
+        },
+        "intro": {
+          "dark": false,
+          "imageColumns": 5,
+          "image": "/images/about/unizova-technologies-branding-solutions.jpg",
+          "subTitle": "[ Branding ]",
+          "title": "Professional Branding Services in Kerala",
+          "paragraphs": [
+            {
+              "id": "17baf1af-664f-4f00-a959-db5afcff8ceb",
+              "text": "At Unizova Technologies, we build powerful and memorable brands that leave a lasting impression. Based in Palakkad, Kerala, we help businesses shape their identity, connect emotionally with their audience, and stand out in a competitive market."
+            },
+            {
+              "id": "68b249bd-b064-43cc-9ea8-ad58b9149754",
+              "text": "Whether you’re a startup or an established business, our complete branding solutions are designed to tell your story, define your voice, and boost your visibility."
+            }
+          ],
+          "buttonText": "Contact Expert",
+          "buttonLink": "/contact-us"
+        },
+        "features": {
+          "title": "What We Offer",
+          "columns": 3,
+          "items": [
+            {
+              "id": "f848f122-d1fb-421c-9283-c95e2e87f35d",
+              "title": "Brand Strategy & Positioning",
+              "description": "We help you define what your brand stands for and how it stands out. Through market insights and clear positioning, we craft a strategy that aligns with your goals, connects with your audience, and sets you apart from the competition.",
+              "icon": "/images/service/icon/colored-icon/information_security.svg",
+              "hoverIcon": "/images/service/icon/information_security.svg",
+              "link": "#"
+            },
+            {
+              "id": "bcc27a03-3f52-45f2-b91d-fcdd490e4236",
+              "title": "Brand Guidelines",
+              "description": "Consistency builds trust. Our Brand Guidelines define how your brand looks, feels, and speaks—covering logos, colors, typography, imagery, and tone of voice. It’s the rulebook that keeps your brand cohesive across all platforms and touchpoints.",
+              "icon": "/images/service/icon/colored-icon/process_automation.svg",
+              "hoverIcon": "/images/service/icon/process_automation.svg",
+              "link": "#"
+            },
+            {
+              "id": "20e439a7-d5ee-427b-98cb-55d56f117c6f",
+              "title": "Digital Branding",
+              "description": "We build your brand’s presence in the digital world—visually, verbally, and strategically. From social media to websites, we create a consistent and compelling identity that captures attention, builds trust, and drives engagement across all digital platforms.",
+              "icon": "/images/service/icon/colored-icon/mobile_platforms.svg",
+              "hoverIcon": "/images/service/icon/mobile_platforms.svg",
+              "link": "#"
+            }
+          ]
+        },
+        "process": {
+          "enabled": false,
+          "subTitle": "Our process",
+          "title": "",
+          "text": "",
+          "buttonText": "Contact Experts",
+          "buttonLink": "/contact-us",
+          "steps": []
+        },
+        "showTestimonials": true,
+        "updatedAt": "2026-11-27T10:07:58.085Z"
+      },
+      {
+        "id": "4b99e994-f59b-4249-9551-fe24c2d342d0",
+        "slug": "content-marketing-company-in-kerala",
+        "order": 1,
+        "published": true,
+        "seo": {
+          "title": "Content Marketing Company in Kerala | Unizova Technologies",
+          "description": "Content that builds trust and drives action: content strategy, website and landing page copy, social media content and creative copywriting in Kerala.",
+          "keywords": "content marketing kerala, copywriting kerala, social media content",
+          "noindex": false
+        },
+        "banner": {
+          "title": "Create Meaningful Content. Build Lasting Connections",
+          "description": "We create strategic, engaging, and value-driven content that helps brands communicate their stories, connect with the right audience, and build lasting relationships. Through creative storytelling and data-driven strategies, we turn content into a powerful tool for brand awareness, audience engagement, and business growth.",
+          "image": "/images/banner/inner-header/unix-web-solutions-webdesigning.jpg"
+        },
+        "intro": {
+          "dark": true,
+          "imageColumns": 5,
+          "image": "/images/about/unizova-technologies-web-design.jpg",
+          "subTitle": "",
+          "title": "Websites Designed to Inspire. Built to Convert",
+          "paragraphs": [
+            {
+              "id": "71cc17fc-2a03-4800-a4e6-8014518a50e8",
+              "text": "Every brand has a story worth sharing. We help businesses turn their ideas, expertise, and vision into compelling content that captures attention and builds meaningful connections. With a blend of creativity, strategy, and digital insights, we create content that strengthens brand identity and drives audience engagement."
+            },
+            {
+              "id": "7ef6166e-866e-42ed-b0ff-6394b82a2671",
+              "text": "In a world full of information, the right message makes all the difference. Let Unizova Technologies create content that gives your brand a distinctive voice, builds audience trust, and inspires action."
+            }
+          ],
+          "buttonText": "Contact Expert",
+          "buttonLink": "/contact-us"
+        },
+        "features": {
+          "title": "Content Solutions We Offer",
+          "columns": 3,
+          "items": [
+            {
+              "id": "c034236b-42e4-4106-95df-d1a7439c3647",
+              "title": "Strategic Content Development",
+              "description": "We build result-oriented content plans that align your brand message with audience interests and business objectives.",
+              "icon": "/images/service/icon/colored-icon/information_security.svg",
+              "hoverIcon": "/images/service/icon/information_security.svg",
+              "link": "#"
+            },
+            {
+              "id": "00238c60-ae9b-46c0-ba4d-f818f0c1e158",
+              "title": "Website & Landing Page Content",
+              "description": "We develop clear, engaging website content that strengthens your digital presence and turns visitors into potential customers.",
+              "icon": "/images/service/icon/colored-icon/process_automation.svg",
+              "hoverIcon": "/images/service/icon/process_automation.svg",
+              "link": "#"
+            },
+            {
+              "id": "684608ac-e5d5-4f27-90b6-64054bb51b79",
+              "title": "Social Media Content Creation",
+              "description": "We develop platform-specific content that keeps your audience engaged and your brand consistently visible.",
+              "icon": "/images/service/icon/colored-icon/process_automation.svg",
+              "hoverIcon": "/images/service/icon/process_automation.svg",
+              "link": "#"
+            },
+            {
+              "id": "3fde4e2c-bf05-4a24-be03-c8698ac6dcda",
+              "title": "Creative Copywriting",
+              "description": "We craft persuasive and memorable copy that communicates your brand's value and inspires meaningful action.",
+              "icon": "/images/service/icon/colored-icon/mobile_platforms.svg",
+              "hoverIcon": "/images/service/icon/mobile_platforms.svg",
+              "link": "#"
+            },
+            {
+              "id": "c6ecd76c-5934-4a55-a840-710a72ec756e",
+              "title": "Brand Communication",
+              "description": "We establish a consistent brand voice and messaging style across all your digital communication channels.",
+              "icon": "/images/service/icon/colored-icon/mobile_platforms.svg",
+              "hoverIcon": "/images/service/icon/mobile_platforms.svg",
+              "link": "#"
+            },
+            {
+              "id": "756ddcf3-359b-4092-9000-7b013033a134",
+              "title": "Content Campaigns",
+              "description": "We plan and develop creative content campaigns that support product launches, promotions, and business objectives.",
+              "icon": "/images/service/icon/colored-icon/mobile_platforms.svg",
+              "hoverIcon": "/images/service/icon/mobile_platforms.svg",
+              "link": "#"
+            }
+          ]
+        },
+        "process": {
+          "enabled": false,
+          "subTitle": "Our process",
+          "title": "",
+          "text": "",
+          "buttonText": "Contact Experts",
+          "buttonLink": "/contact-us",
+          "steps": []
+        },
+        "showTestimonials": true,
+        "updatedAt": "2026-11-27T10:07:58.094Z"
+      },
+      {
+        "id": "ed0e9fa1-5eec-4024-a90e-aa09281df2bf",
+        "slug": "crm-software-company-in-kerala",
+        "order": 2,
+        "published": true,
+        "seo": {
+          "title": "CRM Software Development Company in Kerala | Unizova",
+          "description": "Custom CRM software for Kerala businesses: lead management, sales pipelines, customer data, workflow automation and real-time dashboards. Book a demo.",
+          "keywords": "crm software kerala, custom crm development, lead management software",
+          "noindex": false
+        },
+        "banner": {
+          "title": "CRM",
+          "description": "Every customer interaction creates an opportunity. With the right CRM solution, you can manage relationships more effectively, empower your sales team, and make smarter business decisions.",
+          "image": ""
+        },
+        "intro": {
+          "dark": false,
+          "imageColumns": 6,
+          "image": "/images/about/unizova-technologies-degital-marketing.jpg",
+          "subTitle": "CRM Software",
+          "title": "Smarter Customer Management. Stronger Business Relationships.",
+          "paragraphs": [
+            {
+              "id": "0c03f66d-e746-46a7-83eb-4bd4bc80aa0a",
+              "text": "We create powerful CRM software that transforms the way businesses manage customers, sales, and everyday operations. Our solutions bring essential business information, communication, and workflows together in one centralized platform, helping teams work efficiently, build stronger relationships, and make informed decisions."
+            }
+          ],
+          "buttonText": "Book a Demo",
+          "buttonLink": "/contact-us"
+        },
+        "features": {
+          "title": "Our CRM Solutions",
+          "columns": 2,
+          "items": [
+            {
+              "id": "5b37be94-08ce-474c-8ebf-ff1acde50783",
+              "title": "Custom CRM Development",
+              "description": "We build tailored CRM platforms designed around your business processes, customer management needs, and operational goals.",
+              "icon": "/images/service/icon/colored-icon/information_security.svg",
+              "hoverIcon": "/images/service/icon/information_security.svg",
+              "link": "#"
+            },
+            {
+              "id": "a5233f71-dee7-4ae7-a290-fc703a6794c7",
+              "title": "Lead Management System",
+              "description": "Capture, organize, track, and manage leads throughout the sales journey to improve conversion opportunities.",
+              "icon": "/images/service/icon/colored-icon/process_automation.svg",
+              "hoverIcon": "/images/service/icon/process_automation.svg",
+              "link": "#"
+            },
+            {
+              "id": "fa71f0bf-dd01-46ca-aa5f-d26fd7e16bf5",
+              "title": "Sales Pipeline Management",
+              "description": "Monitor sales activities, track deal progress, manage follow-ups, and gain better visibility into your sales performance.",
+              "icon": "/images/service/icon/colored-icon/mobile_platforms.svg",
+              "hoverIcon": "/images/service/icon/mobile_platforms.svg",
+              "link": "#"
+            },
+            {
+              "id": "c1ca7e29-0d6b-4a36-bd4c-d4beeec169f3",
+              "title": "Customer Data Management",
+              "description": "Maintain centralized customer profiles, interaction histories, communication records, and important business information.",
+              "icon": "/images/service/icon/colored-icon/mobile_platforms.svg",
+              "hoverIcon": "/images/service/icon/mobile_platforms.svg",
+              "link": "#"
+            },
+            {
+              "id": "495c2f46-4889-4974-94e4-603d0f2b3aca",
+              "title": "Workflow & Task Automation",
+              "description": "Automate repetitive activities, follow-up reminders, task assignments, and everyday business processes.",
+              "icon": "/images/service/icon/colored-icon/mobile_platforms.svg",
+              "hoverIcon": "/images/service/icon/mobile_platforms.svg",
+              "link": "#"
+            },
+            {
+              "id": "885e3559-e635-43fe-a2e3-f5085662cf1d",
+              "title": "CRM Dashboard & Reporting.",
+              "description": "Access real-time business insights through visual dashboards, performance reports, and customizable analytics",
+              "icon": "/images/service/icon/colored-icon/mobile_platforms.svg",
+              "hoverIcon": "/images/service/icon/mobile_platforms.svg",
+              "link": "#"
+            }
+          ]
+        },
+        "process": {
+          "enabled": true,
+          "subTitle": "Our process",
+          "title": "Technology That Simplifies Business",
+          "text": "We follow a structured development approach to create CRM platforms that deliver practical business value.",
+          "buttonText": "Contact Experts",
+          "buttonLink": "/contact-us",
+          "steps": [
+            {
+              "id": "faf49045-c706-4344-b219-cac2dd35dfc7",
+              "title": "Business Analysis",
+              "content": "Understand your sales process, customer journey, and business requirements."
+            },
+            {
+              "id": "7bb6c0cf-74fc-4855-a280-468410eaad48",
+              "title": "Solution Planning",
+              "content": "Define CRM architecture, features, workflows, and integration requirements."
+            },
+            {
+              "id": "10cfb824-c661-4189-83f7-8f29f40a4c76",
+              "title": "Design & Development",
+              "content": "Build an intuitive, functional, and customized CRM platform."
+            },
+            {
+              "id": "61890668-9e59-464c-91bd-bcacb2b7520c",
+              "title": "Integration & Testing",
+              "content": "Connect essential business tools and ensure system reliability and performance."
+            },
+            {
+              "id": "1a6ea784-ecbe-431c-9330-e1731f4f4fab",
+              "title": "Deployment & Support",
+              "content": "Launch your CRM system and provide ongoing technical assistance and improvements."
+            }
+          ]
+        },
+        "showTestimonials": true,
+        "updatedAt": "2026-11-27T10:07:58.105Z"
+      },
+      {
+        "id": "d44076d5-2b44-4cd7-81c3-335ec14a6078",
+        "slug": "custom-software-company-in-kerala",
+        "order": 3,
+        "published": true,
+        "seo": {
+          "title": "Custom Software Development Company in Kerala | Unizova",
+          "description": "Custom business software built around your processes: enterprise, CRM, HRM and ERP systems designed, developed and supported by Unizova in Kerala.",
+          "keywords": "custom software development kerala, software company kerala, enterprise software",
+          "noindex": false
+        },
+        "banner": {
+          "title": "Custom Software Development",
+          "description": "At Unizova Technologies, we develop custom software solutions tailored to your unique business needs. From streamlining operations to automating workflows, we create scalable, secure, and intelligent software that drives efficiency, simplifies processes, and supports long-term business growth.",
+          "image": ""
+        },
+        "intro": {
+          "dark": false,
+          "imageColumns": 6,
+          "image": "/images/about/unizova-technologies-degital-marketing.jpg",
+          "subTitle": "Custom Software",
+          "title": "Software Solutions Built Around Your Business Needs",
+          "paragraphs": [
+            {
+              "id": "3bbe0ac7-e24d-437e-b7fb-d38e2299b7a4",
+              "text": "Every business has unique challenges, and your software should reflect that. At Unizova Technologies, we create tailor-made software solutions that align with your goals, enhance productivity, and simplify complex business operations. We combine innovation and advanced technology to deliver reliable solutions that grow with your business."
+            }
+          ],
+          "buttonText": "Book a Demo",
+          "buttonLink": "/contact-us"
+        },
+        "features": {
+          "title": "What We Offer",
+          "columns": 2,
+          "items": [
+            {
+              "id": "e5800806-6c88-4fcf-916b-be2784c92e93",
+              "title": "Custom Business Software",
+              "description": "Tailor-made applications designed around your unique business processes.",
+              "icon": "/images/service/icon/colored-icon/information_security.svg",
+              "hoverIcon": "/images/service/icon/information_security.svg",
+              "link": "#"
+            },
+            {
+              "id": "37c6361a-d59a-43a5-a5cf-93122db17b4f",
+              "title": "Enterprise Software Development",
+              "description": "Powerful solutions to manage and optimize complex business operations.",
+              "icon": "/images/service/icon/colored-icon/process_automation.svg",
+              "hoverIcon": "/images/service/icon/process_automation.svg",
+              "link": "#"
+            },
+            {
+              "id": "6f12c329-d33f-42f1-9ac7-cf0dc430dcf5",
+              "title": "CRM Software Development",
+              "description": "Manage customer relationships, sales activities, and business opportunities efficiently.",
+              "icon": "/images/service/icon/colored-icon/mobile_platforms.svg",
+              "hoverIcon": "/images/service/icon/mobile_platforms.svg",
+              "link": "#"
+            },
+            {
+              "id": "2a022c56-d7cd-4b21-b9f0-adaf4cb2ad49",
+              "title": "HRM Software Development",
+              "description": "Automate employee management, attendance, payroll, and HR operations.",
+              "icon": "/images/service/icon/colored-icon/mobile_platforms.svg",
+              "hoverIcon": "/images/service/icon/mobile_platforms.svg",
+              "link": "#"
+            },
+            {
+              "id": "9e9cff33-cebc-43e6-847f-28df5bea811e",
+              "title": "Business Process Automation",
+              "description": "Automate repetitive tasks and improve operational efficiency.",
+              "icon": "/images/service/icon/colored-icon/mobile_platforms.svg",
+              "hoverIcon": "/images/service/icon/mobile_platforms.svg",
+              "link": "#"
+            },
+            {
+              "id": "2dbd53c1-a79f-41eb-b755-6970a8a5ce0c",
+              "title": "Cloud-Based Software Solutions",
+              "description": "Flexible, accessible, and scalable software built for modern businesses.",
+              "icon": "/images/service/icon/colored-icon/mobile_platforms.svg",
+              "hoverIcon": "/images/service/icon/mobile_platforms.svg",
+              "link": "#"
+            },
+            {
+              "id": "f177fe9e-e4b2-4559-b619-bed81b737a24",
+              "title": "API Development & Integration",
+              "description": "Connect your systems and applications for seamless data exchange.",
+              "icon": "/images/service/icon/colored-icon/mobile_platforms.svg",
+              "hoverIcon": "/images/service/icon/mobile_platforms.svg",
+              "link": "#"
+            }
+          ]
+        },
+        "process": {
+          "enabled": true,
+          "subTitle": "Our process",
+          "title": "Why Choose Unizova Technologies?",
+          "text": "We combine technical expertise, innovative thinking, and a business-focused approach to develop software that delivers real value. From initial planning to deployment and ongoing support, we ensure every solution is reliable, scalable, and aligned with your business objectives.",
+          "buttonText": "Contact Experts",
+          "buttonLink": "/contact-us",
+          "steps": [
+            {
+              "id": "a40528d0-fb60-41d1-a1d6-8413a516eaf5",
+              "title": "Requirement Analysis",
+              "content": ""
+            },
+            {
+              "id": "a3c690db-80b5-4695-9bc4-56a18d1bfb75",
+              "title": "Strategy & Planning",
+              "content": ""
+            },
+            {
+              "id": "02070b0d-b46a-4a05-997e-da6f31bfbef7",
+              "title": "UI/UX Design",
+              "content": ""
+            },
+            {
+              "id": "c17c7f7c-1db3-4c72-b952-e712990fed5e",
+              "title": "Development & Integration",
+              "content": ""
+            },
+            {
+              "id": "cb8acaaf-1bdb-4254-9b39-724cac980f74",
+              "title": "Testing & Quality Assurance",
+              "content": ""
+            },
+            {
+              "id": "d3c22d64-781c-4770-bc84-842a6cbce95b",
+              "title": "Deployment & Support",
+              "content": ""
+            }
+          ]
+        },
+        "showTestimonials": true,
+        "updatedAt": "2026-11-27T10:07:58.111Z"
+      },
+      {
+        "id": "6eb57d59-2628-4b29-8056-0f73de9d4283",
+        "slug": "digital-marketing-company-in-kerala",
+        "order": 4,
+        "published": true,
+        "seo": {
+          "title": "Digital Marketing Agency in Kerala | Unizova Technologies",
+          "description": "Grow online with Unizova, a digital marketing agency in Kerala: SEO, social media marketing, Google Ads and performance campaigns that bring real leads.",
+          "keywords": "digital marketing agency kerala, social media marketing kerala, google ads kerala",
+          "noindex": false
+        },
+        "banner": {
+          "title": "Elevate Your Brand. Expand Your Digital Reach.",
+          "description": "We help businesses build a powerful digital presence through creative marketing strategies and intelligent digital solutions. From increasing brand visibility to attracting potential customers, we combine creativity, technology, and market insights to create meaningful digital experiences that support business growth.",
+          "image": "/images/banner/inner-header/unix-web-solutions-digital-marketing.jpg"
+        },
+        "intro": {
+          "dark": true,
+          "imageColumns": 5,
+          "image": "/images/about/unizova-technologies-degital-marketing.jpg",
+          "subTitle": "Digital Marketing",
+          "title": "Digital Marketing Company in Kerala",
+          "paragraphs": [
+            {
+              "id": "b3f793cf-bd20-4efa-bab7-f53f7c6fb3f6",
+              "text": "Unizova Technologies is a results-driven digital marketing company in Kerala, helping businesses grow their online presence, generate qualified leads, and boost sales. We offer a complete range of digital marketing services tailored to your business goals—whether you're a local startup or an established brand looking to dominate the online space."
+            },
+            {
+              "id": "af18a59b-4d10-440c-b627-eb82f2beebb3",
+              "text": "Our team of digital marketing experts uses data-driven strategies and the latest tools to deliver measurable results. From SEO and Google Ads to social media marketing and content creation, we help you connect with the right audience at the right time."
+            }
+          ],
+          "buttonText": "Contact Expert",
+          "buttonLink": "/contact-us"
+        },
+        "features": {
+          "title": "Our Digital Marketing Solutions",
+          "columns": 3,
+          "items": [
+            {
+              "id": "22d741d5-9b3d-4c63-8da7-c44b0ff9fe75",
+              "title": "Search Engine Optimization (SEO)",
+              "description": "Improve your website's search visibility, attract relevant organic traffic, and connect with customers actively searching for your services.",
+              "icon": "/images/service/icon/colored-icon/information_security.svg",
+              "hoverIcon": "/images/service/icon/information_security.svg",
+              "link": "#"
+            },
+            {
+              "id": "ec2ebe38-0c0e-4433-a868-7c7e61badd80",
+              "title": "Social Media Marketing",
+              "description": "Build meaningful audience connections through strategic content, creative campaigns, and consistent social media engagement.",
+              "icon": "/images/service/icon/colored-icon/process_automation.svg",
+              "hoverIcon": "/images/service/icon/process_automation.svg",
+              "link": "#"
+            },
+            {
+              "id": "ba2fd50c-eec8-46e4-9e23-6256c8a750b7",
+              "title": "Performance Marketing",
+              "description": "Drive targeted traffic, generate quality leads, and improve campaign outcomes through data-driven digital advertising.",
+              "icon": "/images/service/icon/colored-icon/mobile_platforms.svg",
+              "hoverIcon": "/images/service/icon/mobile_platforms.svg",
+              "link": "#"
+            },
+            {
+              "id": "15c8f278-d9ab-4fc2-a129-7f0ec20aa642",
+              "title": "Google Ads Management",
+              "description": "Reach potential customers through targeted search, display, and video advertising campaigns",
+              "icon": "/images/service/icon/colored-icon/mobile_platforms.svg",
+              "hoverIcon": "/images/service/icon/mobile_platforms.svg",
+              "link": "#"
+            },
+            {
+              "id": "7ed20c75-31f6-46bf-a8c7-68b1682b5e0d",
+              "title": "Email Marketing",
+              "description": "Build stronger customer relationships through personalized email campaigns, business updates, and promotional communication.",
+              "icon": "/images/service/icon/colored-icon/mobile_platforms.svg",
+              "hoverIcon": "/images/service/icon/mobile_platforms.svg",
+              "link": "#"
+            },
+            {
+              "id": "7de815ee-4320-4d35-8761-9289d35ff9bb",
+              "title": "Digital Strategy & Consulting",
+              "description": "Develop a clear digital roadmap aligned with your business objectives, target audience, and growth opportunities.",
+              "icon": "/images/service/icon/colored-icon/mobile_platforms.svg",
+              "hoverIcon": "/images/service/icon/mobile_platforms.svg",
+              "link": "#"
+            }
+          ]
+        },
+        "process": {
+          "enabled": false,
+          "subTitle": "Our process",
+          "title": "",
+          "text": "",
+          "buttonText": "Contact Experts",
+          "buttonLink": "/contact-us",
+          "steps": []
+        },
+        "showTestimonials": true,
+        "updatedAt": "2026-11-27T10:07:58.125Z"
+      },
+      {
+        "id": "6e8c8101-ee6d-4d3f-830b-8c3266ceffd1",
+        "slug": "ecommerce-development-company-in-kerala",
+        "order": 5,
+        "published": true,
+        "seo": {
+          "title": "E-commerce Website Development Company in Kerala | Unizova",
+          "description": "Launch an online store that sells: custom e-commerce development, mobile commerce, secure payment integration and easy store management in Kerala.",
+          "keywords": "ecommerce website development kerala, online store development, ecommerce company kerala",
+          "noindex": false
+        },
+        "banner": {
+          "title": "Build Your Online Store. Expand Your Business.",
+          "description": "We create powerful, scalable, and user-friendly eCommerce websites that turn visitors into customers. From intuitive shopping experiences to secure payment integrations, we develop digital storefronts that simplify online selling and help businesses grow in the competitive digital marketplace.",
+          "image": "/images/banner/inner-header/unix-web-solutions-webdesigning.jpg"
+        },
+        "intro": {
+          "dark": true,
+          "imageColumns": 5,
+          "image": "/images/about/unizova-technologies-web-design.jpg",
+          "subTitle": "",
+          "title": "Redefining the Way You Sell Online",
+          "paragraphs": [
+            {
+              "id": "655ab9c8-e8f5-4e58-8941-211256bc8f0d",
+              "text": "We develop next-generation eCommerce platforms that help businesses establish a strong digital presence and unlock new opportunities. Combining innovative design, powerful functionality, and seamless technology, we create online shopping experiences that make buying easier and business operations smarter."
+            }
+          ],
+          "buttonText": "Contact Expert",
+          "buttonLink": "/contact-us"
+        },
+        "features": {
+          "title": "Our App Development Solutions",
+          "columns": 3,
+          "items": [
+            {
+              "id": "eb58f185-6303-464d-a594-b4341545bdd2",
+              "title": "Custom Online Store Development",
+              "description": "Purpose-built eCommerce platforms designed around your business model, products, and customer expectations.",
+              "icon": "/images/service/icon/colored-icon/information_security.svg",
+              "hoverIcon": "/images/service/icon/information_security.svg",
+              "link": "#"
+            },
+            {
+              "id": "d5acf634-1d28-4131-a24d-41a12cce849f",
+              "title": "Intuitive Shopping Experiences",
+              "description": "User-friendly navigation, smart product discovery, and streamlined shopping journeys that encourage conversions.",
+              "icon": "/images/service/icon/colored-icon/process_automation.svg",
+              "hoverIcon": "/images/service/icon/process_automation.svg",
+              "link": "#"
+            },
+            {
+              "id": "744ea6e0-6dae-492c-a5d8-c56049a0ad24",
+              "title": "Mobile Commerce Solutions",
+              "description": "Responsive and mobile-first shopping experiences that allow customers to shop anytime, anywhere.",
+              "icon": "/images/service/icon/colored-icon/process_automation.svg",
+              "hoverIcon": "/images/service/icon/process_automation.svg",
+              "link": "#"
+            },
+            {
+              "id": "22afb98a-c643-467d-b9ab-5dee08a2aa9f",
+              "title": "Smart Payment Solutions",
+              "description": "Secure and flexible payment gateway integrations for convenient and reliable transactions.",
+              "icon": "/images/service/icon/colored-icon/process_automation.svg",
+              "hoverIcon": "/images/service/icon/process_automation.svg",
+              "link": "#"
+            },
+            {
+              "id": "c48a6159-f865-4ec9-b6e2-a4ae9c6d6dd3",
+              "title": "eCommerce Platform Integration",
+              "description": "Connect your online store with CRM, ERP, accounting, marketing, and other essential business systems.",
+              "icon": "/images/service/icon/colored-icon/process_automation.svg",
+              "hoverIcon": "/images/service/icon/process_automation.svg",
+              "link": "#"
+            },
+            {
+              "id": "6cf560e3-19f5-4194-8fc9-f4b6b95c8912",
+              "title": "Advanced Product Management",
+              "description": "Simplified product listings, category management, pricing controls, and inventory administration.",
+              "icon": "/images/service/icon/colored-icon/process_automation.svg",
+              "hoverIcon": "/images/service/icon/process_automation.svg",
+              "link": "#"
+            }
+          ]
+        },
+        "process": {
+          "enabled": false,
+          "subTitle": "Our process",
+          "title": "",
+          "text": "",
+          "buttonText": "Contact Experts",
+          "buttonLink": "/contact-us",
+          "steps": []
+        },
+        "showTestimonials": true,
+        "updatedAt": "2026-11-27T10:07:58.129Z"
+      },
+      {
+        "id": "1ff4e1d1-752e-4309-b917-3f33ea6e6572",
+        "slug": "erp-software-company-in-kerala",
+        "order": 6,
+        "published": true,
+        "seo": {
+          "title": "ERP Software Development Company in Kerala | Unizova",
+          "description": "Custom ERP software that connects finance, inventory, sales, purchase and operations in one system. Built and supported by Unizova Technologies, Kerala.",
+          "keywords": "erp software kerala, custom erp development, inventory management software",
+          "noindex": false
+        },
+        "banner": {
+          "title": "ERP Software Development",
+          "description": "Bring your entire business ecosystem together with intelligent ERP solutions. Unizova Technologies develops customized enterprise software that connects departments, streamlines workflows, and gives you greater control over every business operation.",
+          "image": ""
+        },
+        "intro": {
+          "dark": false,
+          "imageColumns": 6,
+          "image": "/images/about/unizova-technologies-degital-marketing.jpg",
+          "subTitle": "ERP Software",
+          "title": "Smarter Systems. Seamless Business Operations",
+          "paragraphs": [
+            {
+              "id": "5e50abeb-5516-4d0d-acf2-e91899de5de5",
+              "text": "We develop intelligent and integrated ERP software solutions that bring your entire business operations together on a unified platform. From finance and inventory to sales, human resources, and operations, our customized ERP systems simplify complex workflows, improve productivity, and provide the visibility businesses need to make smarter decisions."
+            },
+            {
+              "id": "f8843aea-b78c-4855-b9aa-d52d7a8351ac",
+              "text": "Move beyond disconnected systems and manual processes. Build a unified digital platform that helps your business operate with greater clarity, efficiency, and confidence."
+            }
+          ],
+          "buttonText": "Book a Demo",
+          "buttonLink": "/contact-us"
+        },
+        "features": {
+          "title": "Our ERP Software Solutions",
+          "columns": 2,
+          "items": [
+            {
+              "id": "bcc7c9b5-ccd1-43a6-a4d8-a45bf3fffb8f",
+              "title": "Custom ERP Development",
+              "description": "We build flexible ERP platforms tailored to your business structure, industry requirements, and operational workflows.",
+              "icon": "/images/service/icon/colored-icon/information_security.svg",
+              "hoverIcon": "/images/service/icon/information_security.svg",
+              "link": "#"
+            },
+            {
+              "id": "c3f7c534-5bd8-4765-834e-4eea8b7d4e14",
+              "title": "Finance & Accounting Management",
+              "description": "Simplify financial operations through expense tracking, invoicing, budgeting, accounting, and financial reporting.",
+              "icon": "/images/service/icon/colored-icon/process_automation.svg",
+              "hoverIcon": "/images/service/icon/process_automation.svg",
+              "link": "#"
+            },
+            {
+              "id": "3e1921b0-2118-4256-b8cd-e1a40aa8e7c7",
+              "title": "AInventory & Stock Management",
+              "description": "Monitor stock levels, manage warehouses, track product movements, and optimize inventory operations.",
+              "icon": "/images/service/icon/colored-icon/mobile_platforms.svg",
+              "hoverIcon": "/images/service/icon/mobile_platforms.svg",
+              "link": "#"
+            },
+            {
+              "id": "f7689702-8f67-41ca-9462-dc3b8a9d653e",
+              "title": "Sales & Purchase Management",
+              "description": "Manage sales orders, purchase requests, supplier information, quotations, and business transactions efficiently.",
+              "icon": "/images/service/icon/colored-icon/mobile_platforms.svg",
+              "hoverIcon": "/images/service/icon/mobile_platforms.svg",
+              "link": "#"
+            },
+            {
+              "id": "89f96ac8-5d62-4fe8-bba0-77225ce981f5",
+              "title": "Human Resource Management",
+              "description": "Organize employee information, attendance, payroll, leave management, and workforce administration.",
+              "icon": "/images/service/icon/colored-icon/mobile_platforms.svg",
+              "hoverIcon": "/images/service/icon/mobile_platforms.svg",
+              "link": "#"
+            },
+            {
+              "id": "3b7b0f84-2cd1-427e-b3de-0373b1833114",
+              "title": "Customer & Vendor Management",
+              "description": "Maintain centralized customer and supplier records, manage interactions, and strengthen business relationships.",
+              "icon": "/images/service/icon/colored-icon/mobile_platforms.svg",
+              "hoverIcon": "/images/service/icon/mobile_platforms.svg",
+              "link": "#"
+            },
+            {
+              "id": "39bbada0-f919-4883-b388-ce09db02126c",
+              "title": "Production & Operations Management",
+              "description": "Coordinate production activities, monitor operational workflows, manage resources, and improve process efficiency.",
+              "icon": "/images/service/icon/colored-icon/mobile_platforms.svg",
+              "hoverIcon": "/images/service/icon/mobile_platforms.svg",
+              "link": "#"
+            },
+            {
+              "id": "61ef3239-5f90-4ae5-949c-be47ad0ef155",
+              "title": "Business Intelligence & Reporting",
+              "description": "Access real-time dashboards, detailed reports, and valuable business insights for informed decision-making.",
+              "icon": "/images/service/icon/colored-icon/mobile_platforms.svg",
+              "hoverIcon": "/images/service/icon/mobile_platforms.svg",
+              "link": "#"
+            },
+            {
+              "id": "ef19e67e-dbce-40d0-b7bd-7292a0ecaf79",
+              "title": "Workflow Automation & Integration",
+              "description": "Automate repetitive business processes and connect different departments through integrated workflows.",
+              "icon": "/images/service/icon/colored-icon/mobile_platforms.svg",
+              "hoverIcon": "/images/service/icon/mobile_platforms.svg",
+              "link": "#"
+            }
+          ]
+        },
+        "process": {
+          "enabled": true,
+          "subTitle": "Our process",
+          "title": "Bring Your Entire Business Into One System.",
+          "text": "Manage your business with greater clarity, control, and confidence. Our ERP solutions connect people, processes, and information to create a more efficient and productive organization.",
+          "buttonText": "Contact Experts",
+          "buttonLink": "/contact-us",
+          "steps": [
+            {
+              "id": "e9860542-df81-4fe8-992e-843afc87647f",
+              "title": "Business Analysis",
+              "content": "We understand your business structure, existing processes, challenges, and operational requirements."
+            },
+            {
+              "id": "bb6b3e29-87c7-42c5-9fab-8e3ff8bf5e76",
+              "title": "System Architecture",
+              "content": "We plan the ERP modules, database structure, integrations, and overall system architecture."
+            },
+            {
+              "id": "b09045f4-75a5-4909-a3eb-3c7fb7dc1678",
+              "title": "Design & Development",
+              "content": "We develop a customized ERP platform with intuitive interfaces and powerful functionality."
+            },
+            {
+              "id": "224b4753-58cb-4595-bac0-8782f4e6294e",
+              "title": "Integration & Testing",
+              "content": "We connect business modules, validate workflows, and ensure system reliability and performance."
+            },
+            {
+              "id": "ecbca50c-89bc-44e8-af48-a9352b85ff09",
+              "title": "Deployment & Support",
+              "content": "We implement the ERP solution and provide ongoing maintenance, technical assistance, and enhancements."
+            }
+          ]
+        },
+        "showTestimonials": true,
+        "updatedAt": "2026-11-27T10:07:58.133Z"
+      },
+      {
+        "id": "6d2a1a5a-91c7-48bf-ba35-ae6edb32e2a7",
+        "slug": "graphic-designing-company-kerala",
+        "order": 7,
+        "published": true,
+        "seo": {
+          "title": "Graphic Design Company in Kerala | Unizova Technologies",
+          "description": "Eye-catching graphic design in Kerala: social media creatives, brochures, catalogues and business stationery that make your brand look professional.",
+          "keywords": "graphic design company kerala, brochure design kerala, social media creatives",
+          "noindex": false
+        },
+        "banner": {
+          "title": "Let's Make Your Brand Visually Unforgettable",
+          "description": "Great design does more than look good — it creates recognition, communicates value, and leaves a lasting impression.",
+          "image": "/images/banner/inner-header/unizova-technologies-logo-branding-solutions.jpg"
+        },
+        "intro": {
+          "dark": true,
+          "imageColumns": 5,
+          "image": "/images/about/unizova-technologies-logo-branding-solutions.jpg",
+          "subTitle": "",
+          "title": "Creative Designs. Powerful Impressions.",
+          "paragraphs": [
+            {
+              "id": "290604e0-a361-4bc2-a1a9-570bf0328f8e",
+              "text": "We transform ideas into visually compelling designs that communicate your brand's story. From marketing creatives to professional brand materials, we create impactful visuals that capture attention, build recognition, and connect with your audience."
+            }
+          ],
+          "buttonText": "Contact Expert",
+          "buttonLink": "/contact-us"
+        },
+        "features": {
+          "title": "What we do",
+          "columns": 3,
+          "items": [
+            {
+              "id": "d71557bd-dc5f-4baf-b00e-1ecf8aad1dcd",
+              "title": "Social Media Creatives",
+              "description": "Eye-catching designs for social media campaigns, posts, stories, and advertisements.",
+              "icon": "/images/service/icon/colored-icon/information_security.svg",
+              "hoverIcon": "/images/service/icon/information_security.svg",
+              "link": "#"
+            },
+            {
+              "id": "8807521d-8eaa-4303-b4c9-7441b065e4c5",
+              "title": "Brochure & Catalogue Design",
+              "description": "Professionally designed brochures, product catalogues, and company profiles.",
+              "icon": "/images/service/icon/colored-icon/process_automation.svg",
+              "hoverIcon": "/images/service/icon/process_automation.svg",
+              "link": "#"
+            },
+            {
+              "id": "4c8445fc-9029-4126-b221-24f5105281c6",
+              "title": "Corporate & Business Stationery",
+              "description": "Professional business cards, letterheads, envelopes, and office stationery.",
+              "icon": "/images/service/icon/colored-icon/mobile_platforms.svg",
+              "hoverIcon": "/images/service/icon/mobile_platforms.svg",
+              "link": "#"
+            }
+          ]
+        },
+        "process": {
+          "enabled": false,
+          "subTitle": "Our process",
+          "title": "",
+          "text": "",
+          "buttonText": "Contact Experts",
+          "buttonLink": "/contact-us",
+          "steps": []
+        },
+        "showTestimonials": true,
+        "updatedAt": "2026-11-27T10:07:58.137Z"
+      },
+      {
+        "id": "a72920f8-25ac-4282-bb50-054da71952a9",
+        "slug": "graphic-designing",
+        "order": 8,
+        "published": true,
+        "seo": {
+          "title": "Graphic Design Services | Unizova Technologies",
+          "description": "Social media, marketing, promotional and digital design services from Unizova Technologies that help your brand communicate clearly and stand out.",
+          "keywords": "graphic design services",
+          "noindex": true
+        },
+        "banner": {
+          "title": "Graphic Designing",
+          "description": "Great design is more than making something look good. It communicates your brand, captures attention, builds trust, and makes your business memorable.",
+          "image": "/images/banner/inner-header/unizova-technologies-logo-branding-solutions.jpg"
+        },
+        "intro": {
+          "dark": true,
+          "imageColumns": 5,
+          "image": "/images/about/unizova-technologies-logo-branding-solutions.jpg",
+          "subTitle": "",
+          "title": "Creative Design. Clear Communication. Stronger Brands.",
+          "paragraphs": [
+            {
+              "id": "a56800f1-d5df-43fd-acf3-0784ce31f941",
+              "text": "At Unizova Technologies, we create purposeful and engaging visual designs that help businesses communicate their ideas, promote their products, and build a consistent brand identity across digital and print platforms."
+            },
+            {
+              "id": "c704dcb4-c8e0-4ea8-8400-0b8a826f20d8",
+              "text": "From a single social media creative to a complete visual communication system, we combine creativity, strategy, and modern design principles to create visuals that connect with your audience."
+            }
+          ],
+          "buttonText": "Contact Expert",
+          "buttonLink": "/contact-us"
+        },
+        "features": {
+          "title": "What we do",
+          "columns": 3,
+          "items": [
+            {
+              "id": "efc89ed0-9537-4d12-838e-9a89c11473ed",
+              "title": "Social Media Design",
+              "description": "Make your social media presence more attractive, consistent, and engaging.",
+              "icon": "/images/service/icon/colored-icon/information_security.svg",
+              "hoverIcon": "/images/service/icon/information_security.svg",
+              "link": "#"
+            },
+            {
+              "id": "d7705ee0-3520-4f49-830e-26512a201fbb",
+              "title": "Marketing & Promotional Design",
+              "description": "Turn your marketing messages into powerful visual experiences.",
+              "icon": "/images/service/icon/colored-icon/process_automation.svg",
+              "hoverIcon": "/images/service/icon/process_automation.svg",
+              "link": "#"
+            },
+            {
+              "id": "d3bed17d-97cd-4c08-bff4-5a9378ff2fbe",
+              "title": "Digital Design",
+              "description": "Create visuals that work seamlessly across your digital platforms.",
+              "icon": "/images/service/icon/colored-icon/mobile_platforms.svg",
+              "hoverIcon": "/images/service/icon/mobile_platforms.svg",
+              "link": "#"
+            }
+          ]
+        },
+        "process": {
+          "enabled": false,
+          "subTitle": "Our process",
+          "title": "",
+          "text": "",
+          "buttonText": "Contact Experts",
+          "buttonLink": "/contact-us",
+          "steps": []
+        },
+        "showTestimonials": true,
+        "updatedAt": "2026-11-27T10:07:58.141Z"
+      },
+      {
+        "id": "003b33b3-27ca-4334-b953-7a47591d1b05",
+        "slug": "hrm-software-company-in-kerala",
+        "order": 9,
+        "published": true,
+        "seo": {
+          "title": "HRMS & Payroll Software Company in Kerala | Unizova",
+          "description": "HRMS and payroll software for Kerala businesses: employee records, attendance and shifts, automated payroll and recruitment in one easy platform.",
+          "keywords": "hrms software kerala, payroll software kerala, hr management software",
+          "noindex": false
+        },
+        "banner": {
+          "title": "HRMS",
+          "description": "Effective workforce management starts with the right systems. Bring your HR activities into one intelligent platform and create a workplace where people and processes work better together.",
+          "image": ""
+        },
+        "intro": {
+          "dark": false,
+          "imageColumns": 6,
+          "image": "/images/about/unizova-technologies-degital-marketing.jpg",
+          "subTitle": "HRM Software",
+          "title": "Empower Your Workforce. Simplify Your HR Operations.",
+          "paragraphs": [
+            {
+              "id": "54c26af3-688c-4a1a-8fed-5897c15c5bbd",
+              "text": "We develop intelligent HRM software solutions that simplify workforce management and transform the way organizations manage their people. From employee records and attendance tracking to payroll and performance management, our solutions bring essential HR operations together in one centralized platform."
+            },
+            {
+              "id": "15c04d9d-88dd-4ad5-adb9-916053dea0c4",
+              "text": "Partner with Unizova Technologies to build smarter HR systems that simplify administration and support organizational growth."
+            }
+          ],
+          "buttonText": "Book a Demo",
+          "buttonLink": "/contact-us"
+        },
+        "features": {
+          "title": "Our HRM Software Solutions",
+          "columns": 2,
+          "items": [
+            {
+              "id": "24ce4d5d-7f35-4f13-b03f-7a5668c746d8",
+              "title": "Centralized Employee Administration",
+              "description": "Organize employee profiles, professional records, documents, and organizational information within a unified management system.",
+              "icon": "/images/service/icon/colored-icon/information_security.svg",
+              "hoverIcon": "/images/service/icon/information_security.svg",
+              "link": "#"
+            },
+            {
+              "id": "f8bfff49-51c4-441b-a3b9-3f96f775ffcc",
+              "title": "Smart Attendance & Shift Management",
+              "description": "Monitor employee attendance, working hours, shifts, and leave records through streamlined digital workflows.",
+              "icon": "/images/service/icon/colored-icon/process_automation.svg",
+              "hoverIcon": "/images/service/icon/process_automation.svg",
+              "link": "#"
+            },
+            {
+              "id": "58e5bedb-fe23-4b7d-adb2-f26121b519d5",
+              "title": "Automated Payroll Processing",
+              "description": "Simplify salary administration with structured payroll calculations, deductions, allowances, and digital payslips.",
+              "icon": "/images/service/icon/colored-icon/mobile_platforms.svg",
+              "hoverIcon": "/images/service/icon/mobile_platforms.svg",
+              "link": "#"
+            },
+            {
+              "id": "0c02c61b-e81d-4cca-a459-1b7bccca494f",
+              "title": "Talent Acquisition Management",
+              "description": "Manage recruitment activities, candidate profiles, interview schedules, and hiring workflows from one platform.",
+              "icon": "/images/service/icon/colored-icon/mobile_platforms.svg",
+              "hoverIcon": "/images/service/icon/mobile_platforms.svg",
+              "link": "#"
+            },
+            {
+              "id": "3bb13468-bd85-4f88-b7f9-5e8789bc7464",
+              "title": "Employee Performance & Appraisal",
+              "description": "Track individual goals, evaluate performance, manage feedback, and support continuous employee development.",
+              "icon": "/images/service/icon/colored-icon/mobile_platforms.svg",
+              "hoverIcon": "/images/service/icon/mobile_platforms.svg",
+              "link": "#"
+            },
+            {
+              "id": "28bc8417-e3ea-4a19-bfa1-ec8e461152e3",
+              "title": "Leave & Approval Management",
+              "description": "Digitize leave applications, approval processes, holiday calendars, and employee absence tracking.",
+              "icon": "/images/service/icon/colored-icon/mobile_platforms.svg",
+              "hoverIcon": "/images/service/icon/mobile_platforms.svg",
+              "link": "#"
+            }
+          ]
+        },
+        "process": {
+          "enabled": true,
+          "subTitle": "Our process",
+          "title": "Our HRM Development Approach",
+          "text": "We develop HRM platforms that adapt to your business structure, workforce requirements, and operational workflows.",
+          "buttonText": "Contact Experts",
+          "buttonLink": "/contact-us",
+          "steps": [
+            {
+              "id": "af580738-fc0a-403e-9e24-17fae8566860",
+              "title": "Analyze",
+              "content": "Analyze your organization's HR processes and workforce requirements."
+            },
+            {
+              "id": "58b48d6a-f723-477c-9c28-d5d197d02e39",
+              "title": "Plan",
+              "content": "Define the required modules, features, workflows, and system architecture."
+            },
+            {
+              "id": "b62f76b6-298c-489c-baea-671318baacfe",
+              "title": "Develop",
+              "content": "Build a user-friendly HRM platform tailored to your business operations."
+            },
+            {
+              "id": "a463fcba-0b43-47e9-ae90-7d128c1119c5",
+              "title": "Integrate",
+              "content": "Connect essential systems and automate everyday HR activities."
+            },
+            {
+              "id": "75213dac-7591-48ca-a6c0-90823c06c63b",
+              "title": "Deploy & Support",
+              "content": "Implement the solution and provide continuous technical assistance."
+            }
+          ]
+        },
+        "showTestimonials": true,
+        "updatedAt": "2026-11-27T10:07:58.148Z"
+      },
+      {
+        "id": "028ce4f6-8abd-4694-a908-de965560e0f2",
+        "slug": "logo-branding-company-kerala",
+        "order": 10,
+        "published": true,
+        "seo": {
+          "title": "Logo Design Company in Kerala | Brand Identity | Unizova",
+          "description": "Custom logo design and brand identity in Kerala. Unizova creates memorable logos with the right typography and colours to make a lasting impression.",
+          "keywords": "logo design kerala, logo design company kerala, brand identity design",
+          "noindex": false
+        },
+        "banner": {
+          "title": "Create a Logo. Build an Identity. Make a Lasting Impression.",
+          "description": "We design unique, memorable, and meaningful logos that reflect your brand's personality. From concept to creation, we craft visual identities that help your business stand out and connect with your audience",
+          "image": "/images/banner/inner-header/unix-web-solutions-branding.jpg"
+        },
+        "intro": {
+          "dark": true,
+          "imageColumns": 5,
+          "image": "/images/about/unizova-technologies-logo=branding.jpg",
+          "subTitle": "Logo Branding",
+          "title": "More Than a Logo, It's Your Brand Identity.",
+          "paragraphs": [
+            {
+              "id": "a4c36b31-347b-44cb-8140-21bf75c50038",
+              "text": "A powerful logo is the foundation of every successful brand. At Unizova Technologies, we combine creativity, strategy, and design expertise to create distinctive logos that communicate your brand values, build recognition, and leave a lasting impression."
+            }
+          ],
+          "buttonText": "Contact Expert",
+          "buttonLink": "/contact-us"
+        },
+        "features": {
+          "title": "What We Offer",
+          "columns": 3,
+          "items": [
+            {
+              "id": "d475e4cc-fa76-4d55-a67c-d800277b3346",
+              "title": "Custom Logo Design",
+              "description": "Unique logos tailored to your business identity and vision.",
+              "icon": "/images/service/icon/colored-icon/information_security.svg",
+              "hoverIcon": "/images/service/icon/information_security.svg",
+              "link": "#"
+            },
+            {
+              "id": "e8fa721b-3a39-4b56-81be-27f88984ad3c",
+              "title": "Brand Identity Design",
+              "description": "Consistent visual elements that define your brand.",
+              "icon": "/images/service/icon/colored-icon/process_automation.svg",
+              "hoverIcon": "/images/service/icon/process_automation.svg",
+              "link": "#"
+            },
+            {
+              "id": "588520ca-7270-453f-8163-08c72d83fb62",
+              "title": "Typography & Colour Selection",
+              "description": "Carefully selected fonts and colours that express your brand personality.",
+              "icon": "/images/service/icon/colored-icon/mobile_platforms.svg",
+              "hoverIcon": "/images/service/icon/mobile_platforms.svg",
+              "link": "#"
+            }
+          ]
+        },
+        "process": {
+          "enabled": false,
+          "subTitle": "Our process",
+          "title": "",
+          "text": "",
+          "buttonText": "Contact Experts",
+          "buttonLink": "/contact-us",
+          "steps": []
+        },
+        "showTestimonials": true,
+        "updatedAt": "2026-11-27T10:07:58.154Z"
+      },
+      {
+        "id": "be39f71c-32a7-49fc-a65d-ddb007771873",
+        "slug": "mobile-app-development-company-kerala",
+        "order": 11,
+        "published": true,
+        "seo": {
+          "title": "Mobile App Development Company in Kerala | Unizova",
+          "description": "Android, iOS and cross-platform app development in Kerala. Unizova designs and builds fast, user-friendly mobile apps with secure backends and APIs.",
+          "keywords": "mobile app development kerala, android app development kerala, ios app development",
+          "noindex": false
+        },
+        "banner": {
+          "title": "Innovative Apps. Exceptional Experiences.",
+          "description": "We build intelligent, intuitive, and high-performing mobile applications that bring businesses closer to their customers. By combining creative thinking with advanced technology, we turn complex ideas into seamless digital experiences that deliver real business value.",
+          "image": "/images/banner/inner-header/unix-web-solutions-webdesigning.jpg"
+        },
+        "intro": {
+          "dark": true,
+          "imageColumns": 5,
+          "image": "/images/about/unizova-technologies-app-development.jpg",
+          "subTitle": "Mobile App Development",
+          "title": "Innovation in Every Touch",
+          "paragraphs": [
+            {
+              "id": "29df857c-35ca-4a4d-b994-7efdf729313d",
+              "text": "At Unizova Technologies, we specialize in developing high-quality, feature-rich Android and iOS mobile applications tailored to your business needs. Our custom mobile app development services help startups, SMEs, and enterprises build engaging apps that drive growth, boost user engagement, and deliver seamless user experiences."
+            },
+            {
+              "id": "c923f390-aead-4589-8406-3520ba2703eb",
+              "text": "We build native, hybrid, and cross-platform mobile apps using the latest technologies like Flutter, React Native, Kotlin, and Swift, ensuring high performance, security, and scalability. Whether you're launching a business app, ecommerce app, booking app, or custom on-demand solution, we turn your vision into a fully functional mobile application."
+            }
+          ],
+          "buttonText": "Contact Expert",
+          "buttonLink": "/contact-us"
+        },
+        "features": {
+          "title": "What we do",
+          "columns": 3,
+          "items": [
+            {
+              "id": "f2ade51f-956a-4e44-b4bc-b9ded788d493",
+              "title": "Custom Mobile App Development",
+              "description": "We build personalized mobile applications designed around your business model, operational needs, and customer expectations.",
+              "icon": "/images/service/icon/colored-icon/information_security.svg",
+              "hoverIcon": "/images/service/icon/information_security.svg",
+              "link": "#"
+            },
+            {
+              "id": "f5eed07b-4229-4b2d-b0b9-d130bd5dd4c3",
+              "title": "Android App Development",
+              "description": "We create reliable, feature-rich Android applications with intuitive interfaces and seamless performance across devices.",
+              "icon": "/images/service/icon/colored-icon/process_automation.svg",
+              "hoverIcon": "/images/service/icon/process_automation.svg",
+              "link": "#"
+            },
+            {
+              "id": "c4960f35-0255-4bee-8015-c2476d7e6274",
+              "title": "iOS App Development",
+              "description": "We develop high-quality iOS applications that deliver smooth functionality and engaging experiences across Apple devices.",
+              "icon": "/images/service/icon/colored-icon/mobile_platforms.svg",
+              "hoverIcon": "/images/service/icon/mobile_platforms.svg",
+              "link": "#"
+            },
+            {
+              "id": "9c4b3b23-4f96-4368-99b9-9dce3f6831db",
+              "title": "Cross-Platform App Development",
+              "description": "We build applications that operate across multiple platforms, helping businesses reach wider audiences with efficient development solutions.",
+              "icon": "/images/service/icon/colored-icon/mobile_platforms.svg",
+              "hoverIcon": "/images/service/icon/mobile_platforms.svg",
+              "link": "#"
+            },
+            {
+              "id": "35f17ab6-50f8-42aa-9c7e-cb6bb1686001",
+              "title": "UI/UX Design & Development",
+              "description": "We create intuitive interfaces and user-focused experiences that make mobile applications simple, engaging, and enjoyable to use.",
+              "icon": "/images/service/icon/colored-icon/mobile_platforms.svg",
+              "hoverIcon": "/images/service/icon/mobile_platforms.svg",
+              "link": "#"
+            },
+            {
+              "id": "28d4a750-6812-49b4-bed9-8852b62a7723",
+              "title": "Backend & API Development",
+              "description": "We develop robust backend systems and integrate APIs to ensure smooth communication between applications, servers, and third-party platforms.",
+              "icon": "/images/service/icon/colored-icon/mobile_platforms.svg",
+              "hoverIcon": "/images/service/icon/mobile_platforms.svg",
+              "link": "#"
+            },
+            {
+              "id": "b79bdfb6-acf6-4c9e-8ee7-2c59106e1d6d",
+              "title": "AI-Integrated Mobile Applications",
+              "description": "We incorporate intelligent features and AI-powered capabilities to improve automation, personalization, and application functionality.",
+              "icon": "/images/service/icon/colored-icon/mobile_platforms.svg",
+              "hoverIcon": "/images/service/icon/mobile_platforms.svg",
+              "link": "#"
+            },
+            {
+              "id": "a63c00e4-6301-40e2-aa88-f18d70ea0b31",
+              "title": "App Maintenance & Enhancement",
+              "description": "We provide continuous support, feature upgrades, security improvements, and performance optimization to keep applications up to date.",
+              "icon": "/images/service/icon/colored-icon/mobile_platforms.svg",
+              "hoverIcon": "/images/service/icon/mobile_platforms.svg",
+              "link": "#"
+            }
+          ]
+        },
+        "process": {
+          "enabled": false,
+          "subTitle": "Our process",
+          "title": "",
+          "text": "",
+          "buttonText": "Contact Experts",
+          "buttonLink": "/contact-us",
+          "steps": []
+        },
+        "showTestimonials": true,
+        "updatedAt": "2026-11-27T10:07:58.159Z"
+      },
+      {
+        "id": "06651605-f98e-491d-86e5-58c1ba5ff9c0",
+        "slug": "package-designing",
+        "order": 12,
+        "published": true,
+        "seo": {
+          "title": "Package Design Company in Kerala | Unizova Technologies",
+          "description": "Product, luxury and eco-friendly packaging design in Kerala. Unizova creates packaging that stands out on the shelf and makes your brand memorable.",
+          "keywords": "packaging design kerala, product packaging design, label design kerala",
+          "noindex": false
+        },
+        "banner": {
+          "title": "Package Designing",
+          "description": "We design impactful, creative, and memorable packaging that captures attention, communicates your brand identity, and turns everyday products into exceptional brand experiences.",
+          "image": "/images/banner/inner-header/unizova-technologies-logo-branding-solutions.jpg"
+        },
+        "intro": {
+          "dark": true,
+          "imageColumns": 5,
+          "image": "/images/about/unizova-technologies-package-design.jpg",
+          "subTitle": "",
+          "title": "Packaging That Makes Your Brand Unforgettable",
+          "paragraphs": [
+            {
+              "id": "91ac4614-2796-4619-a2c0-1e2bd2323da2",
+              "text": "Your packaging is more than just a container — it is a powerful part of your brand identity. At Unizova Technologies, we create strategic packaging designs that combine creativity, functionality, and visual appeal."
+            },
+            {
+              "id": "8ffb8a61-136b-4a4f-bdde-f76aba28b957",
+              "text": "Whether you're launching a new product or refreshing an existing brand, our designs help communicate your product's value and create a lasting impression."
+            }
+          ],
+          "buttonText": "Contact Expert",
+          "buttonLink": "/contact-us"
+        },
+        "features": {
+          "title": "What we do",
+          "columns": 3,
+          "items": [
+            {
+              "id": "b6316019-70ae-4f77-9643-72fbef7219c3",
+              "title": "Product Packaging Design",
+              "description": "Creative packaging concepts tailored to your product, target audience, and brand positioning.",
+              "icon": "/images/service/icon/colored-icon/information_security.svg",
+              "hoverIcon": "/images/service/icon/information_security.svg",
+              "link": "#"
+            },
+            {
+              "id": "ad55f1f3-de6e-4f2e-9689-ddef876e4264",
+              "title": "Luxury Packaging Design",
+              "description": "Premium packaging concepts that enhance perceived value and deliver a sophisticated customer experience.",
+              "icon": "/images/service/icon/colored-icon/process_automation.svg",
+              "hoverIcon": "/images/service/icon/process_automation.svg",
+              "link": "#"
+            },
+            {
+              "id": "d2018444-7bf8-408d-999a-ba1f780cd939",
+              "title": "Eco-Friendly Packaging Design",
+              "description": "Thoughtful packaging designs that support sustainable materials and environmentally conscious branding.",
+              "icon": "/images/service/icon/colored-icon/mobile_platforms.svg",
+              "hoverIcon": "/images/service/icon/mobile_platforms.svg",
+              "link": "#"
+            }
+          ]
+        },
+        "process": {
+          "enabled": false,
+          "subTitle": "Our process",
+          "title": "",
+          "text": "",
+          "buttonText": "Contact Experts",
+          "buttonLink": "/contact-us",
+          "steps": []
+        },
+        "showTestimonials": true,
+        "updatedAt": "2026-11-27T10:07:58.165Z"
+      },
+      {
+        "id": "d166bd9c-a35d-4b45-8d2a-b6c80cecbf15",
+        "slug": "performance-marketing-company-in-kerala",
+        "order": 13,
+        "published": true,
+        "seo": {
+          "title": "Performance Marketing Agency in Kerala | Unizova",
+          "description": "Turn ad spend into leads and sales. Unizova runs paid search, social media, display and video campaigns in Kerala focused on measurable results.",
+          "keywords": "performance marketing kerala, ppc agency kerala, lead generation kerala",
+          "noindex": false
+        },
+        "banner": {
+          "title": "Turn Every Click Into an Opportunity.",
+          "description": "We create data-driven marketing campaigns designed to reach the right audience, generate quality leads, and maximize your digital growth. By combining creative strategies, audience insights, and continuous optimization, we help businesses achieve measurable marketing outcomes and make every advertising investment count.",
+          "image": "/images/banner/inner-header/unix-web-solutions-webdesigning.jpg"
+        },
+        "intro": {
+          "dark": true,
+          "imageColumns": 5,
+          "image": "/images/about/unizova-technologies-web-design.jpg",
+          "subTitle": "",
+          "title": "Smarter Marketing. Stronger Business Outcomes",
+          "paragraphs": [
+            {
+              "id": "ad1c2597-de35-41bc-99b9-951f849d58ba",
+              "text": "We help brands grow through intelligent digital advertising and performance-driven strategies. By combining audience intelligence, creative campaigns, and data-backed decisions, we build marketing experiences that attract potential customers, strengthen engagement, and create measurable business opportunities."
+            },
+            {
+              "id": "f085c952-0e90-4ecf-aa95-d51a9247030b",
+              "text": "In a world full of information, the right message makes all the difference. Let Unizova Technologies create content that gives your brand a distinctive voice, builds audience trust, and inspires action."
+            }
+          ],
+          "buttonText": "Contact Expert",
+          "buttonLink": "/contact-us"
+        },
+        "features": {
+          "title": "Driving Growth Through Digital Advertising",
+          "columns": 3,
+          "items": [
+            {
+              "id": "01b5b598-f6db-4d4f-a213-73cbadf7cadf",
+              "title": "Paid Search Campaigns",
+              "description": "Position your business in front of customers actively searching for your products and services through strategic search advertising.",
+              "icon": "/images/service/icon/colored-icon/information_security.svg",
+              "hoverIcon": "/images/service/icon/information_security.svg",
+              "link": "#"
+            },
+            {
+              "id": "a245be7d-125b-4d8c-862c-2744f1456972",
+              "title": "Social Media Campaigns",
+              "description": "Create impactful advertising experiences across social platforms to increase brand awareness, audience engagement, and customer acquisition.",
+              "icon": "/images/service/icon/colored-icon/process_automation.svg",
+              "hoverIcon": "/images/service/icon/process_automation.svg",
+              "link": "#"
+            },
+            {
+              "id": "eb3f0b3b-d256-4439-92b8-03cd3e8148e0",
+              "title": "Strategic Lead Generation",
+              "description": "Connect with potential customers through targeted campaigns designed to generate relevant enquiries and business opportunities.",
+              "icon": "/images/service/icon/colored-icon/process_automation.svg",
+              "hoverIcon": "/images/service/icon/process_automation.svg",
+              "link": "#"
+            },
+            {
+              "id": "58e41ada-6843-4f69-91d7-b58627bbde5f",
+              "title": "Display & Video Advertising",
+              "description": "Capture audience attention through compelling visual campaigns across digital advertising networks.",
+              "icon": "/images/service/icon/colored-icon/mobile_platforms.svg",
+              "hoverIcon": "/images/service/icon/mobile_platforms.svg",
+              "link": "#"
+            },
+            {
+              "id": "bb2cbc3a-6a4a-4e41-981f-49e4303be85d",
+              "title": "Audience Targeting & Retargeting",
+              "description": "Reach relevant customer segments and reconnect with previous visitors through intelligent audience targeting.",
+              "icon": "/images/service/icon/colored-icon/mobile_platforms.svg",
+              "hoverIcon": "/images/service/icon/mobile_platforms.svg",
+              "link": "#"
+            },
+            {
+              "id": "54f2e5e2-049e-48ae-8b35-674893132ff3",
+              "title": "Landing Page Optimization",
+              "description": "Create focused landing page experiences that improve user journeys and encourage meaningful conversions.",
+              "icon": "/images/service/icon/colored-icon/mobile_platforms.svg",
+              "hoverIcon": "/images/service/icon/mobile_platforms.svg",
+              "link": "#"
+            }
+          ]
+        },
+        "process": {
+          "enabled": false,
+          "subTitle": "Our process",
+          "title": "",
+          "text": "",
+          "buttonText": "Contact Experts",
+          "buttonLink": "/contact-us",
+          "steps": []
+        },
+        "showTestimonials": true,
+        "updatedAt": "2026-11-27T10:07:58.172Z"
+      },
+      {
+        "id": "f6927b96-e1e4-4611-b732-301d49d55562",
+        "slug": "seo-company-in-kerala",
+        "order": 14,
+        "published": true,
+        "seo": {
+          "title": "SEO Company in Kerala | SEO Services | Unizova Technologies",
+          "description": "Rank higher on Google with a Kerala SEO company: keyword research, on-page and technical SEO, content optimisation and link building that grows traffic.",
+          "keywords": "seo company kerala, seo services kerala, local seo kerala",
+          "noindex": false
+        },
+        "banner": {
+          "title": "Get Discovered. Get Noticed. Grow Organically.",
+          "description": "We help businesses improve their online visibility and connect with the right audience through strategic search engine optimization. By combining technical expertise, keyword intelligence, and quality content, we strengthen your search presence, attract relevant visitors, and create opportunities for long-term digital growth.",
+          "image": "/images/banner/inner-header/unix-web-solutions-webdesigning.jpg"
+        },
+        "intro": {
+          "dark": true,
+          "imageColumns": 5,
+          "image": "/images/about/unizova-technologies-web-design.jpg",
+          "subTitle": "Search Engine Optimization",
+          "title": "Make Your Digital Presence Count",
+          "paragraphs": [
+            {
+              "id": "f6b24d9e-8505-467d-a58e-80223060d464",
+              "text": "A strong online presence begins with being discovered. At Unizova Technologies, we help businesses strengthen their search visibility through intelligent optimization strategies and meaningful digital improvements. From technical website enhancements to strategic content optimization, we focus on connecting your brand with people actively searching for what you offer."
+            }
+          ],
+          "buttonText": "Contact Expert",
+          "buttonLink": "/contact-us"
+        },
+        "features": {
+          "title": "What We Bring to Search Optimization",
+          "columns": 3,
+          "items": [
+            {
+              "id": "24e736ad-6295-4efb-99ec-55efe246e244",
+              "title": "SEO Content Strategy",
+              "description": "We develop search-focused content that answers audience questions, provides value, and supports organic visibility.",
+              "icon": "/images/service/icon/colored-icon/information_security.svg",
+              "hoverIcon": "/images/service/icon/information_security.svg",
+              "link": "#"
+            },
+            {
+              "id": "fbc387da-fc16-4078-981a-619f895d13b9",
+              "title": "Advanced Keyword Research",
+              "description": "We uncover valuable search opportunities by identifying relevant keywords, search intent, and competitive gaps.",
+              "icon": "/images/service/icon/colored-icon/process_automation.svg",
+              "hoverIcon": "/images/service/icon/process_automation.svg",
+              "link": "#"
+            },
+            {
+              "id": "f281b226-1d02-412e-a707-761648c2c497",
+              "title": "Content Optimization",
+              "description": "We create and optimize valuable, search-focused content that aligns with user intent and improves organic visibility.",
+              "icon": "/images/service/icon/colored-icon/process_automation.svg",
+              "hoverIcon": "/images/service/icon/process_automation.svg",
+              "link": "#"
+            },
+            {
+              "id": "151f15fb-8ec9-44ce-a211-8a74b4bb940e",
+              "title": "On-Page SEO",
+              "description": "We optimize website content, page titles, meta descriptions, headings, internal links, and other essential elements to improve search relevance.",
+              "icon": "/images/service/icon/colored-icon/process_automation.svg",
+              "hoverIcon": "/images/service/icon/process_automation.svg",
+              "link": "#"
+            },
+            {
+              "id": "e15ae81b-e07b-4454-8fac-8cdd78e5b589",
+              "title": "Technical SEO",
+              "description": "We improve website structure, crawlability, indexing, page speed, mobile usability, and technical performance.",
+              "icon": "/images/service/icon/colored-icon/process_automation.svg",
+              "hoverIcon": "/images/service/icon/process_automation.svg",
+              "link": "#"
+            },
+            {
+              "id": "8f55e3e7-eceb-4ac4-8b03-a282be45ca48",
+              "title": "Off-Page SEO & Link Building",
+              "description": "We strengthen your website's authority through relevant backlinks and strategic online presence building.",
+              "icon": "/images/service/icon/colored-icon/process_automation.svg",
+              "hoverIcon": "/images/service/icon/process_automation.svg",
+              "link": "#"
+            }
+          ]
+        },
+        "process": {
+          "enabled": false,
+          "subTitle": "Our process",
+          "title": "",
+          "text": "",
+          "buttonText": "Contact Experts",
+          "buttonLink": "/contact-us",
+          "steps": []
+        },
+        "showTestimonials": true,
+        "updatedAt": "2026-11-27T10:07:58.177Z"
+      },
+      {
+        "id": "8d1357e5-8c42-4ee0-87f5-b4b30d2d110c",
+        "slug": "web-designing-company-in-kerala",
+        "order": 15,
+        "published": true,
+        "seo": {
+          "title": "Web Designing Company in Kerala | Unizova Technologies",
+          "description": "Responsive, SEO-friendly website design in Kerala. Unizova designs custom business, CMS and e-commerce websites that look great and convert visitors.",
+          "keywords": "web designing company kerala, website design kerala, responsive web design",
+          "noindex": false
+        },
+        "banner": {
+          "title": "Website Designing",
+          "description": "We create visually stunning, user-friendly, and responsive websites that strengthen your brand, engage your audience, and turn visitors into customers.At Unizova Technologies, we combine creative design, seamless user experiences, and modern web technologies to build digital experiences that move your business forward.",
+          "image": "/images/banner/inner-header/unix-web-solutions-webdesigning.jpg"
+        },
+        "intro": {
+          "dark": true,
+          "imageColumns": 5,
+          "image": "/images/about/unizova-technologies-web-design.jpg",
+          "subTitle": "",
+          "title": "Websites Designed to Inspire. Built to Convert",
+          "paragraphs": [
+            {
+              "id": "00a609f7-f6ac-4bf6-85b8-9c46df22fe8e",
+              "text": "Your website is often the first impression customers have of your business. We design professional websites that communicate your brand's value, build trust, and deliver an exceptional user experience across every device."
+            },
+            {
+              "id": "e2837803-d8e8-4f4c-a778-8ee86ae563c5",
+              "text": "From business websites and corporate platforms to eCommerce stores and custom website interfaces, our designs balance aesthetics, usability, and business objectives."
+            }
+          ],
+          "buttonText": "Contact Expert",
+          "buttonLink": "/contact-us"
+        },
+        "features": {
+          "title": "What We Do",
+          "columns": 3,
+          "items": [
+            {
+              "id": "7bb74be1-ad50-4dea-90cf-a5005fedf022",
+              "title": "Responsive Web Design",
+              "description": "Flexible layouts that deliver consistent performance and usability across desktops, tablets, and smartphones.",
+              "icon": "/images/service/icon/colored-icon/information_security.svg",
+              "hoverIcon": "/images/service/icon/information_security.svg",
+              "link": "#"
+            },
+            {
+              "id": "8f984492-2db1-433d-9434-fa71003f2893",
+              "title": "Custom Designs",
+              "description": "Unique, tailor-made website designs aligned with your brand personality, business requirements, and target audience.",
+              "icon": "/images/service/icon/colored-icon/process_automation.svg",
+              "hoverIcon": "/images/service/icon/process_automation.svg",
+              "link": "#"
+            },
+            {
+              "id": "0d4f13d2-10da-41b5-855e-fa2d5946fb49",
+              "title": "CMS website design",
+              "description": "Build, manage, and scale your digital presence with an intelligent CMS designed for speed, flexibility, and growth.",
+              "icon": "/images/service/icon/colored-icon/process_automation.svg",
+              "hoverIcon": "/images/service/icon/process_automation.svg",
+              "link": "#"
+            },
+            {
+              "id": "782504d6-f89f-441c-8fba-02b6608ef68d",
+              "title": "E-commerce website design",
+              "description": "A powerful e-commerce platform to manage products, orders, payments, and customers in one place.",
+              "icon": "/images/service/icon/colored-icon/mobile_platforms.svg",
+              "hoverIcon": "/images/service/icon/mobile_platforms.svg",
+              "link": "#"
+            },
+            {
+              "id": "c0e75857-54fb-45c2-90e6-236589293b45",
+              "title": "SEO Friendly Websites",
+              "description": "We build websites optimized for search from the ground up. With clean code, fast loading times, mobile responsiveness, and strategic on-page SEO, our sites rank higher and attract more organic traffic.",
+              "icon": "/images/service/icon/colored-icon/mobile_platforms.svg",
+              "hoverIcon": "/images/service/icon/mobile_platforms.svg",
+              "link": "#"
+            }
+          ]
+        },
+        "process": {
+          "enabled": false,
+          "subTitle": "Our process",
+          "title": "",
+          "text": "",
+          "buttonText": "Contact Experts",
+          "buttonLink": "/contact-us",
+          "steps": []
+        },
+        "showTestimonials": true,
+        "updatedAt": "2026-11-27T10:07:58.184Z"
+      },
+      {
+        "id": "97634e07-e4ad-4df5-9f9c-48f48b1907e1",
+        "slug": "web-development-company-in-kerala",
+        "order": 16,
+        "published": true,
+        "seo": {
+          "title": "Website Development Company in Kerala | Unizova",
+          "description": "Fast, secure website development in Kerala: custom business and corporate websites, CMS and dynamic sites, and e-commerce development by Unizova.",
+          "keywords": "website development company kerala, web development kerala, cms website development",
+          "noindex": false
+        },
+        "banner": {
+          "title": "Digital Experiences Engineered for Growth.",
+          "description": "We turn business ideas into powerful digital platforms through innovative web technologies and thoughtful development. From professional business websites to complex web applications, we build reliable, scalable, and high-performing solutions that help businesses operate smarter and grow faster.",
+          "image": "/images/banner/inner-header/unix-web-solutions-webdesigning.jpg"
+        },
+        "intro": {
+          "dark": true,
+          "imageColumns": 5,
+          "image": "/images/about/unizova-technologies-web-design.jpg",
+          "subTitle": "",
+          "title": "Building Digital Foundations for Tomorrow",
+          "paragraphs": [
+            {
+              "id": "ed4e1840-3d63-4459-a871-bd9be4e25dd5",
+              "text": "We develop powerful, responsive, and scalable websites that help businesses establish their digital presence and achieve their goals. By combining innovative technologies with strategic thinking, we create seamless digital solutions that deliver performance, functionality, and lasting value."
+            }
+          ],
+          "buttonText": "Contact Expert",
+          "buttonLink": "/contact-us"
+        },
+        "features": {
+          "title": "What We Create",
+          "columns": 3,
+          "items": [
+            {
+              "id": "4ed785c7-3cea-4b8a-a346-73625ccfb509",
+              "title": "Bespoke Website Development",
+              "description": "Custom-built websites that reflect your business identity and deliver the right experience to your audience.",
+              "icon": "/images/service/icon/colored-icon/information_security.svg",
+              "hoverIcon": "/images/service/icon/information_security.svg",
+              "link": "#"
+            },
+            {
+              "id": "281f0f70-0cc4-488c-8547-7a37e418ec61",
+              "title": "Business & Corporate Websites",
+              "description": "Professional digital platforms that showcase your services, communicate your value, and strengthen your online presence.",
+              "icon": "/images/service/icon/colored-icon/process_automation.svg",
+              "hoverIcon": "/images/service/icon/process_automation.svg",
+              "link": "#"
+            },
+            {
+              "id": "e60575d4-f186-4e0e-a7d5-880fde9b8bbd",
+              "title": "CMS & Dynamic Websites",
+              "description": "Flexible content-driven websites that make managing and updating your digital presence simple and efficient.",
+              "icon": "/images/service/icon/colored-icon/process_automation.svg",
+              "hoverIcon": "/images/service/icon/process_automation.svg",
+              "link": "#"
+            },
+            {
+              "id": "350d4e6d-6f4f-4ec1-92a0-3ed4cc8ae89b",
+              "title": "E-commerce Development",
+              "description": "Advanced online shopping platforms that simplify product management, transactions, and customer interactions.",
+              "icon": "/images/service/icon/colored-icon/mobile_platforms.svg",
+              "hoverIcon": "/images/service/icon/mobile_platforms.svg",
+              "link": "#"
+            },
+            {
+              "id": "f38cff44-cabe-4a5d-8c40-6b5103f1c299",
+              "title": "Custom Web Applications",
+              "description": "Powerful web-based systems designed to automate processes, improve productivity, and solve business challenges.",
+              "icon": "/images/service/icon/colored-icon/mobile_platforms.svg",
+              "hoverIcon": "/images/service/icon/mobile_platforms.svg",
+              "link": "#"
+            },
+            {
+              "id": "dff356ee-64e8-469a-856b-189649a1ab02",
+              "title": "Integration & Automation",
+              "description": "Connect your website with business tools, third-party services, APIs, and automated workflows.",
+              "icon": "/images/service/icon/colored-icon/mobile_platforms.svg",
+              "hoverIcon": "/images/service/icon/mobile_platforms.svg",
+              "link": "#"
+            }
+          ]
+        },
+        "process": {
+          "enabled": false,
+          "subTitle": "Our process",
+          "title": "",
+          "text": "",
+          "buttonText": "Contact Experts",
+          "buttonLink": "/contact-us",
+          "steps": []
+        },
+        "showTestimonials": true,
+        "updatedAt": "2026-11-27T10:07:58.187Z"
+      }
+    ],
+    "testimonials": [
+      {
+        "id": "ec15d7d1-08b7-43ec-8d42-237493d676cd",
+        "order": 0,
+        "name": "Gafoor Alayan",
+        "position": "Founder Raihan Landscap & Gardening Services",
+        "content": "Unizova Technologies delivered exactly what we needed. Their team understood our vision and transformed it into a modern, fast, and user-friendly website. Their professionalism and attention to detail truly set them apart.",
+        "published": true
+      },
+      {
+        "id": "8df1567d-b697-4b85-95ec-623a2a876de3",
+        "order": 1,
+        "name": "Rubi",
+        "position": "MD & Founder Rubix Furniture",
+        "content": "Choosing Unizova Technologies was one of the best business decisions we made. Their technical expertise, creativity, and commitment to deadlines made the entire process stress-free and successful.",
+        "published": true
+      },
+      {
+        "id": "f2e9dca1-c9ab-4fac-9e1a-357cff145264",
+        "order": 2,
+        "name": "Saheer Mohammed",
+        "position": "MD H&S Tours and Travels",
+        "content": "Working with Unizova Technologies was a fantastic experience. They designed a beautiful, user-friendly website for our travel agency that perfectly represents our brand. Highly professional, creative, and responsive throughout the process!",
+        "published": true
+      },
+      {
+        "id": "f659b46f-df92-4b8d-9485-6c5c5804ae27",
+        "order": 3,
+        "name": "Amal Jhon",
+        "position": "Founder Bodhi Ayurvedic Wellnes Spa",
+        "content": "Unizova Technologies completely transformed our online presence. Within just 3 months of starting their digital marketing services, our leads increased by more than 60%. Their strategy, transparency, and regular reporting really impressed us.",
+        "published": true
+      },
+      {
+        "id": "f0f05f6e-6e71-4d7e-aeee-be643a5ca91d",
+        "order": 4,
+        "name": "Shahanas",
+        "position": "MD Chiraku",
+        "content": "We're delighted with the website designed by Unizova Technologies for our ladies-only travel group, Chiraku! The design is sleek, modern, and perfectly reflects our brand's spirit. Thanku so much.",
+        "published": true
+      }
+    ],
+    "clients": [
+      {
+        "id": "a9b47c2d-270f-4328-a80b-73618f894bae",
+        "order": 0,
+        "name": "Client 1",
+        "logo": "/images/client-logo/brand-logo-1.png",
+        "url": "",
+        "published": true
+      },
+      {
+        "id": "70613e76-e52f-4f76-8a23-0a01cf011240",
+        "order": 1,
+        "name": "Client 2",
+        "logo": "/images/client-logo/brand-logo-2.png",
+        "url": "",
+        "published": true
+      },
+      {
+        "id": "03c12916-362b-4f93-aebc-c13720f7a29e",
+        "order": 2,
+        "name": "Client 3",
+        "logo": "/images/client-logo/brand-logo-3.png",
+        "url": "",
+        "published": true
+      },
+      {
+        "id": "6bc469d1-37c8-4b39-9f05-cce8b0a93b34",
+        "order": 3,
+        "name": "Client 4",
+        "logo": "/images/client-logo/brand-logo-4.png",
+        "url": "",
+        "published": true
+      },
+      {
+        "id": "8e95bf23-c7c5-4398-a198-ac602500877d",
+        "order": 4,
+        "name": "Client 5",
+        "logo": "/images/client-logo/brand-logo-5.png",
+        "url": "",
+        "published": true
+      },
+      {
+        "id": "7996aecf-a2da-4ec2-b0f8-cc7d1921678b",
+        "order": 5,
+        "name": "Client 6",
+        "logo": "/images/client-logo/brand-logo-6.png",
+        "url": "",
+        "published": true
+      },
+      {
+        "id": "b4fbe6e4-b4c3-487e-8004-59dedd2d40a1",
+        "order": 6,
+        "name": "Client 7",
+        "logo": "/images/client-logo/brand-logo-7.png",
+        "url": "",
+        "published": true
+      }
+    ],
+    "industries": [
+      {
+        "id": "3921d84b-5f47-4cb3-9974-b106a6932b6c",
+        "order": 0,
+        "title": "Real Estate",
+        "image": "/images/industries/unizova-technologies-realestate.jpg",
+        "description": "",
+        "published": true
+      },
+      {
+        "id": "3fc019ed-536e-4424-b200-fecbd5abe3be",
+        "order": 1,
+        "title": "Healthcare & Life Sciences",
+        "image": "/images/industries/unizova-technologies-health.jpg",
+        "description": "",
+        "published": true
+      },
+      {
+        "id": "8851d4bc-9447-4963-8437-2d1f2b2b493c",
+        "order": 2,
+        "title": "Technology & Business",
+        "image": "/images/industries/unizova-technologies-technology.jpg",
+        "description": "",
+        "published": true
+      },
+      {
+        "id": "82d70db3-9cae-445a-b41b-c5855ae38a61",
+        "order": 3,
+        "title": "Travel & Tourism",
+        "image": "/images/industries/unizova-technologies-travel.jpg",
+        "description": "",
+        "published": true
+      },
+      {
+        "id": "f61063bf-e076-444a-bc2c-a447900a016d",
+        "order": 4,
+        "title": "E-Commerce",
+        "image": "/images/industries/unizova-technologies-shoping.jpg",
+        "description": "",
+        "published": true
+      },
+      {
+        "id": "18443868-ab99-4ab4-9325-5c71cb0be388",
+        "order": 5,
+        "title": "Education & E-Learning",
+        "image": "/images/industries/unizova-technologies-education.jpg",
+        "description": "",
+        "published": true
+      },
+      {
+        "id": "4f90d140-76a3-481a-9106-de1d76367261",
+        "order": 6,
+        "title": "Agriculture",
+        "image": "/images/industries/unizova-technologies-agriculture.jpg",
+        "description": "",
+        "published": true
+      },
+      {
+        "id": "98c84bfb-eb3d-4bc1-ad16-dc501df0e19c",
+        "order": 7,
+        "title": "Manufacturing",
+        "image": "/images/industries/unizova-technologies-manufacturing.jpg",
+        "description": "",
+        "published": true
+      },
+      {
+        "id": "1ad07d7c-a67c-48a6-b3dc-3a142d496692",
+        "order": 8,
+        "title": "HR & Staffing",
+        "image": "/images/industries/unizova-technologies-hr.jpg",
+        "description": "",
+        "published": true
+      }
+    ]
+  },
+  "messages": [],
+  "subscribers": [],
+  "users": [
+    {
+      "id": "52a896b7-58ac-494d-9c87-dbfa52bfcabb",
+      "username": "admin",
+      "name": "Administrator",
+      "password": "$2b$10$yofl7c29DOlT4EsAS8Nx.eMK7cPbXTHQUX0q5NAN8TzIK7bvkRPGS"
+    }
+  ]
+}
