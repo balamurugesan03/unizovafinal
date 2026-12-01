@@ -19,7 +19,7 @@ export function read() {
 }
 
 export const SEO_DEFAULTS = {
-  siteUrl: '',
+  siteUrl: 'https://unizova.com',
   redirects: [],
   defaultOgImage: '/images/banner/banner-01/banner-img-1.jpg',
   locale: 'en_IN',

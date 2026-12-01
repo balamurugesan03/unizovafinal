@@ -75,7 +75,7 @@ Deploy `unizova/` to a Node host (VPS with pm2 + Nginx, Render, Railway…). Run
 
 ### After going live — checklist
 
-1. Admin → Site settings → **SEO & Analytics**: set **Website address** (e.g. `https://www.unizova.com`), then the GA4 ID and the Search Console verification code.
+1. Admin → Site settings → **SEO & Analytics**: set **Website address** (production: `https://unizova.com`), then the GA4 ID and the Search Console verification code.
 2. Admin → Site settings → **Business details**: fill in the street address, city and PIN code. This helps local search ("web design company near me").
 3. In Google Search Console, submit `https://your-domain/sitemap.xml`.
 4. Upload the missing banner images (see below) and a 1200 × 630 default share image.

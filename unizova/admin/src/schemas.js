@@ -114,7 +114,7 @@ export const CONTENT = {
         description: 'Search engines, social sharing, Google Analytics and business details for Google.',
         name: 'seo',
         fields: [
-          { name: 'siteUrl', label: 'Website address', type: 'text', placeholder: 'https://www.unizova.com', help: 'The live domain, used for canonical URLs, the sitemap and share links. Leave empty while testing.' },
+          { name: 'siteUrl', label: 'Website address', type: 'text', placeholder: 'https://unizova.com', help: 'The live domain, used for canonical URLs, the sitemap and share links. Leave empty while testing.' },
           { name: 'defaultOgImage', label: 'Default social share image', type: 'image', help: '1200 × 630 recommended. Used when a page has no image of its own.' },
           { name: 'gaId', label: 'Google Analytics 4 ID', type: 'text', placeholder: 'G-XXXXXXXXXX', half: true },
           { name: 'twitterHandle', label: 'X (Twitter) handle', type: 'text', placeholder: '@unizova', half: true },
