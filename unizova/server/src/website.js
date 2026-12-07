@@ -1,5 +1,5 @@
 // Serves the built website with server-side rendering (full HTML + SEO tags for every page),
-// the admin panel at /admin, and the dynamic sitemap.xml / robots.txt.
+// the admin panel at /site-admin, and the dynamic sitemap.xml / robots.txt.
 import express from 'express';
 import fs from 'node:fs';
 import path from 'node:path';
@@ -33,7 +33,7 @@ export function mountWebsite(app, { siteBundle }) {
     const origin = siteOrigin(req);
     const lines = seo.noindexSite
       ? ['User-agent: *', 'Disallow: /']
-      : ['User-agent: *', 'Allow: /', 'Disallow: /api/', 'Disallow: /admin', '', `Sitemap: ${origin}/sitemap.xml`];
+      : ['User-agent: *', 'Allow: /', 'Disallow: /site-api/', 'Disallow: /site-admin', '', `Sitemap: ${origin}/sitemap.xml`];
     if (seo.robotsExtra) lines.push('', seo.robotsExtra);
     res.type('text/plain').send(lines.join('\n') + '\n');
   });
@@ -69,10 +69,10 @@ ${body}
 `);
   });
 
-  // ---------- Admin panel (built) at /admin ----------
+  // ---------- Admin panel (built) at /site-admin ----------
   if (fs.existsSync(ADMIN_DIST)) {
-    app.use('/admin', express.static(ADMIN_DIST, { index: false, maxAge: '1h' }));
-    app.get(/^\/admin(\/.*)?$/, (req, res) => {
+    app.use('/site-admin', express.static(ADMIN_DIST, { index: false, maxAge: '1h' }));
+    app.get(/^\/site-admin(\/.*)?$/,(req, res) => {
       res.set('X-Robots-Tag', 'noindex, nofollow').sendFile(path.join(ADMIN_DIST, 'index.html'));
     });
   }
@@ -89,7 +89,7 @@ ${body}
   // Permanent (301) redirects keep old links and Google rankings:
   // /page.html → /page, /index.html → /, /Page/ → /page. Runs before static files so the raw
   // index.html template is never served.
-  app.get(/^(?!\/api\/|\/uploads\/|\/admin|\/assets\/).*/, (req, res, next) => {
+  app.get(/^(?!\/site-api\/|\/site-uploads\/|\/site-admin|\/assets\/).*/, (req, res, next) => {
     const p = req.path;
     // Custom redirects managed in Admin → Site settings → Redirects.
     const norm = (u) => (u || '').trim().toLowerCase().replace(/\/+$/, '') || '/';
@@ -108,7 +108,7 @@ ${body}
   app.use('/assets', express.static(path.join(WEBSITE_DIST, 'assets'), { maxAge: '1y', immutable: true }));
   app.use(express.static(WEBSITE_DIST, { index: false, maxAge: '1d' }));
 
-  app.get(/^(?!\/api\/|\/uploads\/).*/, async (req, res, next) => {
+  app.get(/^(?!\/site-api\/|\/site-uploads\/).*/, async (req, res, next) => {
     try {
       const p = req.path;
       // Files that don't exist (e.g. /missing.png) get a plain 404, not the app.
@@ -117,16 +117,16 @@ ${body}
       const ssr = await loadSsr();
       const db = read();
       const route = ssr.routeInfo(p);
-      const data = { '/api/site': siteBundle() };
+      const data = { '/site-api/site': siteBundle() };
       let page = null;
       let notFound = false;
 
-      if (route.kind === 'home') page = data['/api/content/home'] = db.content.home;
-      else if (route.kind === 'about') page = data['/api/content/about'] = db.content.about;
-      else if (route.kind === 'contact') page = data['/api/content/contactPage'] = db.content.contactPage;
+      if (route.kind === 'home') page = data['/site-api/content/home'] = db.content.home;
+      else if (route.kind === 'about') page = data['/site-api/content/about'] = db.content.about;
+      else if (route.kind === 'contact') page = data['/site-api/content/contactPage'] = db.content.contactPage;
       else if (route.kind === 'industries') {
-        page = data['/api/content/industriesPage'] = db.content.industriesPage;
-        data['/api/collections/industries'] = db.collections.industries
+        page = data['/site-api/content/industriesPage'] = db.content.industriesPage;
+        data['/site-api/collections/industries'] = db.collections.industries
           .filter((x) => x.published !== false)
           .sort((a, b) => (a.order ?? 0) - (b.order ?? 0));
       } else if (route.kind === 'service') {
@@ -139,14 +139,14 @@ ${body}
       } else notFound = true;
 
       const html = ssr.render(p, data);
-      const head = ssr.buildHead({ pathname: p, site: data['/api/site'], page, notFound, origin: siteOrigin(req) });
+      const head = ssr.buildHead({ pathname: p, site: data['/site-api/site'], page, notFound, origin: siteOrigin(req) });
       // A share image pointing at a missing file would show a broken preview on WhatsApp/Facebook:
       // fall back to the default share image (or the logo).
       const origin = siteOrigin(req);
       const fileFor = (url) => {
         if (!url.startsWith(origin + '/')) return null;
         const rel = decodeURIComponent(url.slice(origin.length));
-        if (rel.startsWith('/uploads/')) return path.resolve(__dirname, '../uploads', path.basename(rel));
+        if (rel.startsWith('/site-uploads/')) return path.resolve(__dirname, '../uploads', path.basename(rel));
         return path.join(WEBSITE_DIST, path.normalize(rel));
       };
       const s = db.content.settings || {};

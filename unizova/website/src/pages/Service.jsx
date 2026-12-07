@@ -103,7 +103,7 @@ function ServicePage({ page }) {
 }
 
 export default function Service({ slug }) {
-  const { data, loading, error } = useApi(`/api/services/slug/${encodeURIComponent(slug)}`);
+  const { data, loading, error } = useApi(`/site-api/services/slug/${encodeURIComponent(slug)}`);
   if (loading) return <Loader />;
   if (error || !data) return <NotFound />;
   return <ServicePage key={data.id} page={data} />;

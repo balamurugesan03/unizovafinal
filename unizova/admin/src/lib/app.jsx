@@ -19,14 +19,14 @@ export function AuthProvider({ children }) {
     setUnauthorizedHandler(logout);
     if (!getToken()) return setReady(true);
     api
-      .get('/api/auth/me')
+      .get('/site-api/auth/me')
       .then((d) => setUser(d.user))
       .catch(() => setToken(null))
       .finally(() => setReady(true));
   }, [logout]);
 
   const login = async (username, password) => {
-    const d = await api.post('/api/auth/login', { username, password });
+    const d = await api.post('/site-api/auth/login', { username, password });
     setToken(d.token);
     setUser(d.user);
   };

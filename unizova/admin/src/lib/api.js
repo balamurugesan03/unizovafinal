@@ -17,7 +17,7 @@ export async function request(method, path, body) {
   if (body && !isForm) headers['Content-Type'] = 'application/json';
   const res = await fetch(API + path, { method, headers, body: body ? (isForm ? body : JSON.stringify(body)) : undefined });
   const data = await res.json().catch(() => ({}));
-  if (res.status === 401 && path !== '/api/auth/login') onUnauthorized();
+  if (res.status === 401 && path !== '/site-api/auth/login') onUnauthorized();
   if (!res.ok) throw new Error(data.error || `Request failed (${res.status})`);
   return data;
 }

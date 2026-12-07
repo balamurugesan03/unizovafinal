@@ -6,7 +6,7 @@ The original static HTML site is now a dynamic React (Vite) app. Every piece of 
 unizova/
 ├── server/    Express: API, database, image uploads, login, server-side rendering, sitemap/robots
 ├── website/   Public website (React + Vite). Same template design as the HTML version
-└── admin/     Admin panel (React + Vite), served at /admin
+└── admin/     Admin panel (React + Vite), served at /site-admin
 ```
 
 ## Run it locally (development)
@@ -23,7 +23,7 @@ npm run dev            # starts all three with live reload
 | App          | URL                          |
 |--------------|------------------------------|
 | Website      | http://localhost:5173        |
-| Admin panel  | http://localhost:5174/admin/ |
+| Admin panel  | http://localhost:5174/site-admin/ |
 | API          | http://localhost:5000        |
 
 **Admin login:** `admin` / `admin123`. Change it right away under **Account**.
@@ -43,8 +43,9 @@ The single Node server then serves everything:
 | Path | What |
 |------|------|
 | `/` and all pages | Website, fully rendered on the server |
-| `/admin` | Admin panel |
-| `/api/...` | API |
+| `/site-admin` | Admin panel |
+| `/site-api/...` | API |
+| `/site-uploads/...` | Images uploaded in the admin |
 | `/sitemap.xml`, `/robots.txt` | Generated live from the content |
 
 Deploy `unizova/` to a Node host (VPS with pm2 + Nginx, Render, Railway…). Run `npm run build`, then `npm start` in `server/`. Keep `server/data/` and `server/uploads/` on persistent storage and **back them up**. Put the server behind HTTPS.
@@ -59,7 +60,7 @@ Deploy `unizova/` to a Node host (VPS with pm2 + Nginx, Render, Railway…). Run
   - Service, with a list of offerings, on each service page
   - BreadcrumbList on inner pages
   - AboutPage and ContactPage
-- **sitemap.xml** with every published page, last-modified dates and images. **robots.txt** points to it and blocks `/api` and `/admin`.
+- **sitemap.xml** with every published page, last-modified dates and images. **robots.txt** points to it and blocks `/site-api` and `/site-admin`.
 - **Correct status codes.** Unknown pages return a real 404 with noindex. Old `*.html` URLs, uppercase URLs and trailing slashes get a 301 redirect to the clean URL.
 - **Redirects manager:** Admin → Site settings → Redirects.
 - **Unique, length-checked titles and descriptions** for all 21 pages. The text lives in `server/scripts/seo-content.js` and can be edited in the admin.

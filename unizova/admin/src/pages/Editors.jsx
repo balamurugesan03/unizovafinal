@@ -117,7 +117,7 @@ function EditorLayout({ sections, value, setValue }) {
 
 // ---------------- Singleton content (home, about, settings…) ----------------
 function ContentForm({ name, schema, initial }) {
-  const saveFn = useCallback((v) => api.put(`/api/content/${name}`, v), [name]);
+  const saveFn = useCallback((v) => api.put(`/site-api/content/${name}`, v), [name]);
   const ed = useEditor(initial, saveFn);
   return (
     <>
@@ -144,7 +144,7 @@ export function ContentEditor() {
   const [error, setError] = useState(null);
   useEffect(() => {
     setData(null);
-    if (schema) api.get(`/api/content/${name}`).then(setData).catch(setError);
+    if (schema) api.get(`/site-api/content/${name}`).then(setData).catch(setError);
   }, [name, schema]);
   if (!schema) return <NotFound />;
   if (error) return <div className="alert alert-error">{error.message}</div>;
@@ -169,11 +169,11 @@ function CollectionForm({ name, schema, initial, isNew }) {
         }
       }
       if (isNew) {
-        const created = await api.post(`/api/collections/${name}`, body);
+        const created = await api.post(`/site-api/collections/${name}`, body);
         resetLinkCache();
         return created;
       }
-      const updated = await api.put(`/api/collections/${name}/${v.id}`, body);
+      const updated = await api.put(`/site-api/collections/${name}/${v.id}`, body);
       resetLinkCache();
       return updated;
     },
@@ -222,7 +222,7 @@ export function CollectionEditor() {
     setError(null);
     if (!schema) return;
     if (isNew) setData(defaults);
-    else api.get(`/api/collections/${name}/${id}`).then(setData).catch(setError);
+    else api.get(`/site-api/collections/${name}/${id}`).then(setData).catch(setError);
   }, [name, id, isNew, schema, defaults]);
 
   if (!schema) return <NotFound />;

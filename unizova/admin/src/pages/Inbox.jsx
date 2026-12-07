@@ -5,7 +5,7 @@ import { useConfirm, useLoad, useToast } from '../lib/app';
 import { PageHeader, Spinner } from '../components/Layout';
 
 export function Messages() {
-  const { data, setData, loading, error } = useLoad('/api/messages');
+  const { data, setData, loading, error } = useLoad('/site-api/messages');
   const [selected, setSelected] = useState(null);
   const [filter, setFilter] = useState('all');
   const [q, setQ] = useState('');
@@ -23,7 +23,7 @@ export function Messages() {
 
   const setRead = async (m, read) => {
     try {
-      await api.patch(`/api/messages/${m.id}`, { read });
+      await api.patch(`/site-api/messages/${m.id}`, { read });
       setData((d) => d.map((x) => (x.id === m.id ? { ...x, read } : x)));
     } catch (e) {
       toast(e.message, 'error');
@@ -36,7 +36,7 @@ export function Messages() {
   const remove = async (m) => {
     if (!(await confirm({ title: 'Delete this message?', message: `From ${m.name} <${m.email}>` }))) return;
     try {
-      await api.del(`/api/messages/${m.id}`);
+      await api.del(`/site-api/messages/${m.id}`);
       setData((d) => d.filter((x) => x.id !== m.id));
       setSelected(null);
       toast('Message deleted');
@@ -130,7 +130,7 @@ export function Messages() {
 }
 
 export function Subscribers() {
-  const { data, setData, loading, error } = useLoad('/api/subscribers');
+  const { data, setData, loading, error } = useLoad('/site-api/subscribers');
   const [q, setQ] = useState('');
   const toast = useToast();
   const confirm = useConfirm();
@@ -138,7 +138,7 @@ export function Subscribers() {
   const remove = async (s) => {
     if (!(await confirm({ title: `Remove ${s.email}?`, confirmText: 'Remove' }))) return;
     try {
-      await api.del(`/api/subscribers/${s.id}`);
+      await api.del(`/site-api/subscribers/${s.id}`);
       setData((d) => d.filter((x) => x.id !== s.id));
       toast('Subscriber removed');
     } catch (e) {

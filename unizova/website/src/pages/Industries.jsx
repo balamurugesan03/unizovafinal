@@ -4,8 +4,8 @@ import { Arrow, ClientLogos, InnerBanner, Loader, PageEffect, SmartLink } from '
 import NotFound from './NotFound';
 
 export default function Industries() {
-  const page = useApi('/api/content/industriesPage');
-  const list = useApi('/api/collections/industries');
+  const page = useApi('/site-api/content/industriesPage');
+  const list = useApi('/site-api/collections/industries');
   const ready = !!page.data && !!list.data;
   const ref = useTheme(ready);
   useSeo(page.data);

@@ -21,12 +21,12 @@ export async function post(path, body) {
   return data;
 }
 
-// Images uploaded in the admin live on the API server (/uploads/...);
+// Images uploaded in the admin live on the API server (/site-uploads/...);
 // the original template images are bundled with the website (/images/...).
 export function asset(src) {
   if (!src) return '';
   if (/^(https?:)?\/\//.test(src) || src.startsWith('data:')) return src;
-  if (src.startsWith('/uploads/')) return API + src;
+  if (src.startsWith('/site-uploads/')) return API + src;
   return src.startsWith('/') ? src : '/' + src;
 }
 

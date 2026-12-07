@@ -19,7 +19,7 @@ function SlugRoute() {
 }
 
 export default function App() {
-  const { data, error } = useApi('/api/site');
+  const { data, error } = useApi('/site-api/site');
   if (error) {
     return (
       <div style={{ padding: 40, fontFamily: 'sans-serif', textAlign: 'center' }}>

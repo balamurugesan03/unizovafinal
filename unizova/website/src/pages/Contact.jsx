@@ -6,7 +6,7 @@ import NotFound from './NotFound';
 function ContactForm() {
   const { bind, submit, status } = useForm({ firstName: '', lastName: '', email: '', phone: '', message: '' });
   return (
-    <form className="contact-form form-style-border wow fadeInUp" onSubmit={submit('/api/messages', { source: 'Contact page' })}>
+    <form className="contact-form form-style-border wow fadeInUp" onSubmit={submit('/site-api/messages', { source: 'Contact page' })}>
       <div className="row">
         <div className="col-md-6"><input type="text" className="form-control" placeholder="First Name*" required {...bind('firstName')} /></div>
         <div className="col-md-6"><input type="text" className="form-control" placeholder="Last Name*" required {...bind('lastName')} /></div>
@@ -25,7 +25,7 @@ function ContactForm() {
 }
 
 export default function Contact() {
-  const { data, loading, error } = useApi('/api/content/contactPage');
+  const { data, loading, error } = useApi('/site-api/content/contactPage');
   const ref = useTheme(!!data);
   useSeo(data);
   if (loading) return <Loader />;

@@ -9,7 +9,7 @@ import { resetLinkCache } from '../components/fields';
 import NotFound from './NotFound';
 
 function List({ name, schema }) {
-  const { data, setData, loading, error } = useLoad(`/api/collections/${name}`);
+  const { data, setData, loading, error } = useLoad(`/site-api/collections/${name}`);
   const [q, setQ] = useState('');
   const toast = useToast();
   const confirm = useConfirm();
@@ -19,7 +19,7 @@ function List({ name, schema }) {
   const persistOrder = async (list) => {
     setData(list);
     try {
-      await api.put(`/api/collections/${name}/reorder`, { ids: list.map((x) => x.id) });
+      await api.put(`/site-api/collections/${name}/reorder`, { ids: list.map((x) => x.id) });
     } catch (e) {
       toast(e.message, 'error');
     }
@@ -33,7 +33,7 @@ function List({ name, schema }) {
   };
   const togglePublish = async (item) => {
     try {
-      const updated = await api.put(`/api/collections/${name}/${item.id}`, { published: item.published === false });
+      const updated = await api.put(`/site-api/collections/${name}/${item.id}`, { published: item.published === false });
       setData(data.map((x) => (x.id === item.id ? updated : x)));
       toast(updated.published ? 'Published' : 'Hidden from website');
     } catch (e) {
@@ -44,7 +44,7 @@ function List({ name, schema }) {
     const label = titleCol?.value(item) || schema.singular;
     if (!(await confirm({ title: `Delete “${label}”?`, message: 'This cannot be undone.' }))) return;
     try {
-      await api.del(`/api/collections/${name}/${item.id}`);
+      await api.del(`/site-api/collections/${name}/${item.id}`);
       setData(data.filter((x) => x.id !== item.id));
       resetLinkCache();
       toast('Deleted');
@@ -69,7 +69,7 @@ function List({ name, schema }) {
       copy.published = false;
     }
     try {
-      const created = await api.post(`/api/collections/${name}`, copy);
+      const created = await api.post(`/site-api/collections/${name}`, copy);
       toast('Duplicated');
       nav(`/collections/${name}/${created.id}`);
     } catch (e) {

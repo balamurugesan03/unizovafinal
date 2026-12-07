@@ -32,7 +32,7 @@ app.disable('x-powered-by');
 app.use(compression());
 app.use(cors());
 app.use(express.json({ limit: '5mb' }));
-app.use('/uploads', express.static(UPLOAD_DIR, { maxAge: '7d' }));
+app.use('/site-uploads', express.static(UPLOAD_DIR, { maxAge: '7d' }));
 app.use('/images', express.static(path.join(SITE_PUBLIC, 'images'), { maxAge: '7d' }));
 
 const uid = () => crypto.randomUUID();
@@ -50,7 +50,7 @@ function auth(req, res, next) {
   }
 }
 
-app.post('/api/auth/login', (req, res) => {
+app.post('/site-api/auth/login', (req, res) => {
   const { username = '', password = '' } = req.body || {};
   const user = read().users.find((u) => u.username.toLowerCase() === String(username).toLowerCase());
   if (!user || !bcrypt.compareSync(String(password), user.password)) {
@@ -60,9 +60,9 @@ app.post('/api/auth/login', (req, res) => {
   res.json({ token, user: { id: user.id, username: user.username, name: user.name } });
 });
 
-app.get('/api/auth/me', auth, (req, res) => res.json({ user: req.user }));
+app.get('/site-api/auth/me', auth, (req, res) => res.json({ user: req.user }));
 
-app.post('/api/auth/password', auth, wrap(async (req, res) => {
+app.post('/site-api/auth/password', auth, wrap(async (req, res) => {
   const { currentPassword, newPassword, name, username } = req.body || {};
   const user = read().users.find((u) => u.id === req.user.id);
   if (!user) return res.status(404).json({ error: 'User not found' });
@@ -92,15 +92,15 @@ function siteBundle() {
     clients: pub(db.collections.clients),
   };
 }
-app.get('/api/site', (req, res) => res.json(siteBundle()));
+app.get('/site-api/site', (req, res) => res.json(siteBundle()));
 
 // ---------------- Content singletons ----------------
-app.get('/api/content/:key', (req, res) => {
+app.get('/site-api/content/:key', (req, res) => {
   if (!CONTENT_KEYS.includes(req.params.key)) return res.status(404).json({ error: 'Not found' });
   res.json(read().content[req.params.key]);
 });
 
-app.put('/api/content/:key', auth, wrap(async (req, res) => {
+app.put('/site-api/content/:key', auth, wrap(async (req, res) => {
   if (!CONTENT_KEYS.includes(req.params.key)) return res.status(404).json({ error: 'Not found' });
   read().content[req.params.key] = req.body;
   await save();
@@ -126,20 +126,20 @@ function isAdmin(req) {
   }
 }
 
-app.get('/api/services/slug/:slug', (req, res) => {
+app.get('/site-api/services/slug/:slug', (req, res) => {
   const s = read().collections.services.find((x) => x.slug === req.params.slug);
   if (!s || (s.published === false && !isAdmin(req))) return res.status(404).json({ error: 'Page not found' });
   res.json(s);
 });
 
-app.get('/api/collections/:name', (req, res) => {
+app.get('/site-api/collections/:name', (req, res) => {
   const list = collection(req, res);
   if (!list) return;
   const admin = isAdmin(req);
   res.json(list.filter((x) => admin || x.published !== false).sort((a, b) => (a.order ?? 0) - (b.order ?? 0)));
 });
 
-app.get('/api/collections/:name/:id', (req, res) => {
+app.get('/site-api/collections/:name/:id', (req, res) => {
   const list = collection(req, res);
   if (!list) return;
   const item = list.find((x) => x.id === req.params.id);
@@ -150,7 +150,7 @@ function slugTaken(list, slug, exceptId) {
   return list.some((x) => x.slug === slug && x.id !== exceptId);
 }
 
-app.post('/api/collections/:name', auth, wrap(async (req, res) => {
+app.post('/site-api/collections/:name', auth, wrap(async (req, res) => {
   const list = collection(req, res);
   if (!list) return;
   const item = { ...req.body, id: uid(), order: list.length, createdAt: now(), updatedAt: now() };
@@ -163,7 +163,7 @@ app.post('/api/collections/:name', auth, wrap(async (req, res) => {
   res.status(201).json(item);
 }));
 
-app.put('/api/collections/:name/reorder', auth, wrap(async (req, res) => {
+app.put('/site-api/collections/:name/reorder', auth, wrap(async (req, res) => {
   const list = collection(req, res);
   if (!list) return;
   const ids = req.body.ids || [];
@@ -175,7 +175,7 @@ app.put('/api/collections/:name/reorder', auth, wrap(async (req, res) => {
   res.json({ ok: true });
 }));
 
-app.put('/api/collections/:name/:id', auth, wrap(async (req, res) => {
+app.put('/site-api/collections/:name/:id', auth, wrap(async (req, res) => {
   const list = collection(req, res);
   if (!list) return;
   const idx = list.findIndex((x) => x.id === req.params.id);
@@ -188,7 +188,7 @@ app.put('/api/collections/:name/:id', auth, wrap(async (req, res) => {
   res.json(list[idx]);
 }));
 
-app.delete('/api/collections/:name/:id', auth, wrap(async (req, res) => {
+app.delete('/site-api/collections/:name/:id', auth, wrap(async (req, res) => {
   const list = collection(req, res);
   if (!list) return;
   const idx = list.findIndex((x) => x.id === req.params.id);
@@ -201,7 +201,7 @@ app.delete('/api/collections/:name/:id', auth, wrap(async (req, res) => {
 // ---------------- Messages (contact form) ----------------
 const clip = (v, n = 5000) => String(v ?? '').slice(0, n).trim();
 
-app.post('/api/messages', wrap(async (req, res) => {
+app.post('/site-api/messages', wrap(async (req, res) => {
   const b = req.body || {};
   const msg = {
     id: uid(),
@@ -222,9 +222,9 @@ app.post('/api/messages', wrap(async (req, res) => {
   res.status(201).json({ ok: true });
 }));
 
-app.get('/api/messages', auth, (req, res) => res.json(read().messages));
+app.get('/site-api/messages', auth, (req, res) => res.json(read().messages));
 
-app.patch('/api/messages/:id', auth, wrap(async (req, res) => {
+app.patch('/site-api/messages/:id', auth, wrap(async (req, res) => {
   const m = read().messages.find((x) => x.id === req.params.id);
   if (!m) return res.status(404).json({ error: 'Not found' });
   if (typeof req.body.read === 'boolean') m.read = req.body.read;
@@ -232,7 +232,7 @@ app.patch('/api/messages/:id', auth, wrap(async (req, res) => {
   res.json(m);
 }));
 
-app.delete('/api/messages/:id', auth, wrap(async (req, res) => {
+app.delete('/site-api/messages/:id', auth, wrap(async (req, res) => {
   const db = read();
   db.messages = db.messages.filter((x) => x.id !== req.params.id);
   await save();
@@ -240,7 +240,7 @@ app.delete('/api/messages/:id', auth, wrap(async (req, res) => {
 }));
 
 // ---------------- Newsletter ----------------
-app.post('/api/subscribers', wrap(async (req, res) => {
+app.post('/site-api/subscribers', wrap(async (req, res) => {
   const email = clip(req.body?.email, 200).toLowerCase();
   if (!/^\S+@\S+\.\S+$/.test(email)) return res.status(400).json({ error: 'Please enter a valid email address.' });
   const db = read();
@@ -251,9 +251,9 @@ app.post('/api/subscribers', wrap(async (req, res) => {
   res.status(201).json({ ok: true });
 }));
 
-app.get('/api/subscribers', auth, (req, res) => res.json(read().subscribers));
+app.get('/site-api/subscribers', auth, (req, res) => res.json(read().subscribers));
 
-app.delete('/api/subscribers/:id', auth, wrap(async (req, res) => {
+app.delete('/site-api/subscribers/:id', auth, wrap(async (req, res) => {
   const db = read();
   db.subscribers = db.subscribers.filter((x) => x.id !== req.params.id);
   await save();
@@ -293,24 +293,24 @@ function listDir(dir, urlPrefix) {
   return out;
 }
 
-app.get('/api/media', auth, (req, res) => {
-  const uploads = listDir(UPLOAD_DIR, '/uploads').map((f) => ({ ...f, source: 'upload' }));
+app.get('/site-api/media', auth, (req, res) => {
+  const uploads = listDir(UPLOAD_DIR, '/site-uploads').map((f) => ({ ...f, source: 'upload' }));
   const theme = listDir(path.join(SITE_PUBLIC, 'images'), '/images').map((f) => ({ ...f, source: 'theme' }));
   uploads.sort((a, b) => new Date(b.modified) - new Date(a.modified));
   res.json([...uploads, ...theme]);
 });
 
-app.post('/api/media', auth, upload.array('files', 20), wrap(async (req, res) => {
+app.post('/site-api/media', auth, upload.array('files', 20), wrap(async (req, res) => {
   const out = [];
   for (const f of req.files) {
     // Large photos are resized/compressed automatically so pages stay fast.
     const r = await optimizeImage(f.path).catch(() => null);
-    out.push({ name: f.filename, url: `/uploads/${f.filename}`, size: r ? r.after : f.size, source: 'upload' });
+    out.push({ name: f.filename, url: `/site-uploads/${f.filename}`, size: r ? r.after : f.size, source: 'upload' });
   }
   res.status(201).json(out);
 }));
 
-app.delete('/api/media/:name', auth, (req, res) => {
+app.delete('/site-api/media/:name', auth, (req, res) => {
   const name = path.basename(req.params.name);
   const file = path.join(UPLOAD_DIR, name);
   if (!fs.existsSync(file)) return res.status(404).json({ error: 'Not found' });
@@ -319,7 +319,7 @@ app.delete('/api/media/:name', auth, (req, res) => {
 });
 
 // ---------------- Dashboard ----------------
-app.get('/api/stats', auth, (req, res) => {
+app.get('/site-api/stats', auth, (req, res) => {
   const db = read();
   res.json({
     services: db.collections.services.length,
@@ -329,12 +329,12 @@ app.get('/api/stats', auth, (req, res) => {
     messages: db.messages.length,
     unread: db.messages.filter((m) => !m.read).length,
     subscribers: db.subscribers.length,
-    media: listDir(UPLOAD_DIR, '/uploads').length,
+    media: listDir(UPLOAD_DIR, '/site-uploads').length,
     recentMessages: db.messages.slice(0, 5),
   });
 });
 
-app.use('/api', (req, res) => res.status(404).json({ error: 'Not found' }));
+app.use('/site-api', (req, res) => res.status(404).json({ error: 'Not found' }));
 
 // Website (server-rendered), admin panel, sitemap.xml and robots.txt
 mountWebsite(app, { siteBundle });

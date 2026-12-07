@@ -6,7 +6,7 @@ import NotFound from './NotFound';
 function HomeContactForm() {
   const { bind, submit, status } = useForm({ firstName: '', email: '', subject: '', message: '' });
   return (
-    <form className="contact-form form-style-fill" onSubmit={submit('/api/messages', { source: 'Home page' })}>
+    <form className="contact-form form-style-fill" onSubmit={submit('/site-api/messages', { source: 'Home page' })}>
       <div className="row">
         <div className="col-md-12"><input type="text" className="form-control" placeholder="First Name*" required {...bind('firstName')} /></div>
         <div className="col-md-12"><input type="email" className="form-control" placeholder="Email*" required {...bind('email')} /></div>
@@ -25,7 +25,7 @@ function HomeContactForm() {
 
 export default function Home() {
   const { settings } = useSite();
-  const { data, loading, error } = useApi('/api/content/home');
+  const { data, loading, error } = useApi('/site-api/content/home');
   const ref = useTheme(!!data);
   useSeo(data);
 

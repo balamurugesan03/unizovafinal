@@ -73,7 +73,7 @@ const QUICK = [
 
 export function Dashboard() {
   const { user } = useAuth();
-  const { data } = useLoad('/api/stats');
+  const { data } = useLoad('/site-api/stats');
   if (!data) return <Spinner />;
   const stats = [
     { label: 'Service pages', value: data.services, icon: Layers, to: '/collections/services', tone: 'green' },
@@ -153,7 +153,7 @@ export function Account() {
     if (form.newPassword && form.newPassword !== form.confirm) return toast('New passwords do not match', 'error');
     setBusy(true);
     try {
-      const d = await api.post('/api/auth/password', form);
+      const d = await api.post('/site-api/auth/password', form);
       setUser(d.user);
       setForm({ ...form, currentPassword: '', newPassword: '', confirm: '' });
       toast('Account updated');

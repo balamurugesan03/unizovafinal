@@ -4,7 +4,7 @@ import { ClientLogos, Counter, InnerBanner, Loader, PageEffect, Testimonials } f
 import NotFound from './NotFound';
 
 export default function About() {
-  const { data, loading, error } = useApi('/api/content/about');
+  const { data, loading, error } = useApi('/site-api/content/about');
   const ref = useTheme(!!data);
   useSeo(data);
   if (loading) return <Loader />;

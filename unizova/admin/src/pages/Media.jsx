@@ -5,7 +5,7 @@ import { useConfirm, useLoad, useToast } from '../lib/app';
 import { PageHeader, Spinner } from '../components/Layout';
 
 export default function Media() {
-  const { data, loading, error, reload } = useLoad('/api/media');
+  const { data, loading, error, reload } = useLoad('/site-api/media');
   const [tab, setTab] = useState('upload');
   const [q, setQ] = useState('');
   const [busy, setBusy] = useState(false);
@@ -20,7 +20,7 @@ export default function Media() {
     [...files].forEach((f) => fd.append('files', f));
     setBusy(true);
     try {
-      const up = await api.post('/api/media', fd);
+      const up = await api.post('/site-api/media', fd);
       toast(`${up.length} image${up.length > 1 ? 's' : ''} uploaded`);
       setTab('upload');
       reload();
@@ -33,7 +33,7 @@ export default function Media() {
   const remove = async (m) => {
     if (!(await confirm({ title: `Delete ${m.name}?`, message: 'Pages still using this image will show it as missing.' }))) return;
     try {
-      await api.del(`/api/media/${encodeURIComponent(m.name)}`);
+      await api.del(`/site-api/media/${encodeURIComponent(m.name)}`);
       toast('Image deleted');
       reload();
     } catch (e) {

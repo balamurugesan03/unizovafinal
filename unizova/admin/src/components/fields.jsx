@@ -9,7 +9,7 @@ function useLinkOptions() {
   const [opts, setOpts] = useState([]);
   useEffect(() => {
     linkCache ||= api
-      .get('/api/collections/services')
+      .get('/site-api/collections/services')
       .then((list) => [
         { value: '/', label: 'Home' },
         { value: '/about-us', label: 'About Us' },
@@ -33,7 +33,7 @@ export function MediaPicker({ onSelect, onClose }) {
   const [busy, setBusy] = useState(false);
   const fileRef = useRef();
 
-  const load = () => api.get('/api/media').then(setItems).catch((e) => toast(e.message, 'error'));
+  const load = () => api.get('/site-api/media').then(setItems).catch((e) => toast(e.message, 'error'));
   useEffect(() => {
     load();
     const onKey = (e) => e.key === 'Escape' && onClose();
@@ -48,7 +48,7 @@ export function MediaPicker({ onSelect, onClose }) {
     [...files].forEach((f) => fd.append('files', f));
     setBusy(true);
     try {
-      const up = await api.post('/api/media', fd);
+      const up = await api.post('/site-api/media', fd);
       toast(`${up.length} image${up.length > 1 ? 's' : ''} uploaded`);
       if (up.length === 1) return onSelect(up[0].url);
       setTab('upload');
@@ -123,7 +123,7 @@ function ImageField({ value, onChange }) {
         {value ? <img src={asset(value)} alt="" /> : <ImagePlus size={22} />}
       </button>
       <div className="image-meta">
-        <input className="input input-sm mono" value={value || ''} placeholder="/uploads/image.jpg" onChange={(e) => onChange(e.target.value)} />
+        <input className="input input-sm mono" value={value || ''} placeholder="/site-uploads/image.jpg" onChange={(e) => onChange(e.target.value)} />
         <div className="row-actions">
           <button type="button" className="btn btn-sm btn-secondary" onClick={() => setOpen(true)}>
             <ImagePlus size={14} /> {value ? 'Change' : 'Choose'}

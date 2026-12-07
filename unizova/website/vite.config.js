@@ -9,8 +9,8 @@ export default defineConfig({
     port: 5173,
     // In development, API calls, uploads and SEO files are proxied to the Express server.
     proxy: {
-      '/api': 'http://localhost:5000',
-      '/uploads': 'http://localhost:5000',
+      '/site-api': 'http://localhost:5000',
+      '/site-uploads': 'http://localhost:5000',
       '/sitemap.xml': 'http://localhost:5000',
       '/robots.txt': 'http://localhost:5000',
     },

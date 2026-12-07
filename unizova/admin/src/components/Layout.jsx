@@ -56,7 +56,7 @@ export default function Layout() {
 
   useEffect(() => {
     setMobileOpen(false);
-    api.get('/api/stats').then((s) => setUnread(s.unread)).catch(() => {});
+    api.get('/site-api/stats').then((s) => setUnread(s.unread)).catch(() => {});
   }, [pathname]);
 
   useEffect(() => localStorage.setItem('sidebar', collapsed ? 'collapsed' : 'open'), [collapsed]);

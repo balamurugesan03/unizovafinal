@@ -47,6 +47,19 @@ function migrate(db) {
     settings.seo = { ...SEO_DEFAULTS, businessDescription: settings.sidebarText || '' };
     changed = true;
   }
+  // Uploaded images moved from /uploads/... to /site-uploads/... (unizova.com/uploads belongs to another app).
+  const fixUploads = (v) => {
+    if (typeof v === 'string') {
+      const out = v.replace(/(^|["'(\s=])\/uploads\//g, '$1/site-uploads/');
+      if (out !== v) changed = true;
+      return out;
+    }
+    if (Array.isArray(v)) return v.map(fixUploads);
+    if (v && typeof v === 'object') for (const k of Object.keys(v)) v[k] = fixUploads(v[k]);
+    return v;
+  };
+  fixUploads(db.content);
+  fixUploads(db.collections);
   return changed;
 }
 

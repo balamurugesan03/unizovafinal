@@ -210,7 +210,7 @@ function Footer() {
               <div className="widget widget-newsletter">
                 <h2 className="widget-title" style={FOOTER_HEADING}>{settings.newsletterTitle}</h2>
                 <div className="newsletter-description">{settings.newsletterText}</div>
-                <form className="newsletter-form" onSubmit={submit('/api/subscribers')}>
+                <form className="newsletter-form" onSubmit={submit('/site-api/subscribers')}>
                   <input type="email" className="form-control" placeholder="Enter Your Email" required {...bind('email')} />
                   <button type="submit" className="subscribe-btn" aria-label="Subscribe" disabled={status.state === 'sending'}>
                     <i className="fa-solid fa-paper-plane" />

@@ -2,16 +2,16 @@
 // so both always produce the same <head>.
 
 export const STATIC_ROUTES = {
-  '/': { kind: 'home', api: ['/api/content/home'] },
-  '/about-us': { kind: 'about', api: ['/api/content/about'], crumb: 'About Us' },
-  '/industries': { kind: 'industries', api: ['/api/content/industriesPage', '/api/collections/industries'], crumb: 'Industries' },
-  '/contact-us': { kind: 'contact', api: ['/api/content/contactPage'], crumb: 'Contact Us' },
+  '/': { kind: 'home', api: ['/site-api/content/home'] },
+  '/about-us': { kind: 'about', api: ['/site-api/content/about'], crumb: 'About Us' },
+  '/industries': { kind: 'industries', api: ['/site-api/content/industriesPage', '/site-api/collections/industries'], crumb: 'Industries' },
+  '/contact-us': { kind: 'contact', api: ['/site-api/content/contactPage'], crumb: 'Contact Us' },
 };
 
 export function routeInfo(pathname) {
   if (STATIC_ROUTES[pathname]) return STATIC_ROUTES[pathname];
   const m = pathname.match(/^\/([a-z0-9-]+)$/i);
-  if (m) return { kind: 'service', slug: m[1], api: [`/api/services/slug/${m[1]}`] };
+  if (m) return { kind: 'service', slug: m[1], api: [`/site-api/services/slug/${m[1]}`] };
   return { kind: 'missing', api: [] };
 }
 
