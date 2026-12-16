@@ -1,3 +1,5 @@
+import { getSocials } from './socials';
+
 // SEO helpers shared by the browser (client navigation) and the server (server-side rendering),
 // so both always produce the same <head>.
 
@@ -5,6 +7,7 @@ export const STATIC_ROUTES = {
   '/': { kind: 'home', api: ['/site-api/content/home'] },
   '/about-us': { kind: 'about', api: ['/site-api/content/about'], crumb: 'About Us' },
   '/industries': { kind: 'industries', api: ['/site-api/content/industriesPage', '/site-api/collections/industries'], crumb: 'Industries' },
+  '/solutions': { kind: 'solutions', api: [], crumb: 'Solutions' },
   '/contact-us': { kind: 'contact', api: ['/site-api/content/contactPage'], crumb: 'Contact Us' },
 };
 
@@ -80,7 +83,7 @@ export function buildHead({ pathname, site, page, notFound, origin }) {
     description: clean(cfg.businessDescription || settings.sidebarText),
     telephone: phone,
     email: settings.email,
-    sameAs: (settings.socials || []).map((s) => s.url).filter(Boolean),
+    sameAs: getSocials(settings).map((s) => s.url).filter(Boolean),
     areaServed: cfg.areaServed || undefined,
     priceRange: cfg.priceRange || undefined,
   };

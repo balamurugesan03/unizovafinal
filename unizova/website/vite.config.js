@@ -13,6 +13,18 @@ export default defineConfig({
       '/site-uploads': 'http://localhost:5000',
       '/sitemap.xml': 'http://localhost:5000',
       '/robots.txt': 'http://localhost:5000',
+      // Solutions page previews: these apps only allow iframes from their own site, so in
+      // development fetch them through localhost and drop the headers that block framing.
+      '^/(billing|one)/': {
+        target: 'https://unizova.com',
+        changeOrigin: true,
+        configure: (proxy) => {
+          proxy.on('proxyRes', (res) => {
+            delete res.headers['x-frame-options'];
+            delete res.headers['content-security-policy'];
+          });
+        },
+      },
     },
   },
 });

@@ -3,10 +3,13 @@ import { Link, Outlet, useLocation } from 'react-router-dom';
 import { asset } from '../lib/api';
 import { onTheme, useSite } from '../lib/hooks';
 import { FormStatus, SmartLink, SocialIcon, tel, useForm } from './ui';
+import { getSocials } from '../lib/socials';
 
 function NavItems({ mobile }) {
   const { navigation = {} } = useSite();
   const { pathname } = useLocation();
+  // "Solutions" goes to its own page even if the saved menu still links it to "#".
+  const linkOf = (item) => (/^solutions$/i.test(item.label) && (!item.link || item.link === '#') ? '/solutions' : item.link);
   const isActive = (link) => link && link !== '#' && (link === '/' ? pathname === '/' : pathname.startsWith(link));
   const megaActive = (navigation.megaMenu || []).some((g) => g.links.some((l) => isActive(l.link)));
 
@@ -43,8 +46,8 @@ function NavItems({ mobile }) {
             </ul>
           </li>
         ) : (
-          <li key={item.id} className={`nav-item ${isActive(item.link) ? 'active' : ''}`}>
-            <SmartLink className="nav-link" to={item.link}>
+          <li key={item.id} className={`nav-item ${isActive(linkOf(item)) ? 'active' : ''}`}>
+            <SmartLink className="nav-link" to={linkOf(item)}>
               {item.label}
             </SmartLink>
           </li>
@@ -56,7 +59,7 @@ function NavItems({ mobile }) {
 
 function Socials() {
   const { settings } = useSite();
-  return (settings.socials || []).map((s) => (
+  return getSocials(settings).map((s) => (
     <li key={s.id}>
       <a href={s.url} target="_blank" rel="noreferrer" aria-label={s.name}>
         <i className="icon">
@@ -137,7 +140,7 @@ function Header({ inner }) {
             </div>
             <div className="widget-social">
               <ul className="social-icon">
-                {(settings.socials || []).map((s) => (
+                {getSocials(settings).map((s) => (
                   <li key={s.id}>
                     <a href={s.url} target="_blank" rel="noreferrer">
                       <i className="icon">

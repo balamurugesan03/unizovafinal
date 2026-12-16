@@ -6,6 +6,7 @@ import Home from './pages/Home';
 import About from './pages/About';
 import Industries from './pages/Industries';
 import Contact from './pages/Contact';
+import Solutions from './pages/Solutions';
 import Service from './pages/Service';
 import NotFound from './pages/NotFound';
 
@@ -37,6 +38,7 @@ export default function App() {
           <Route path="about-us" element={<About />} />
           <Route path="industries" element={<Industries />} />
           <Route path="contact-us" element={<Contact />} />
+          <Route path="solutions" element={<Solutions />} />
           <Route path=":slug" element={<SlugRoute />} />
           <Route path="*" element={<NotFound />} />
         </Route>

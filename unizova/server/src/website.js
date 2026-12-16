@@ -46,6 +46,7 @@ export function mountWebsite(app, { siteBundle }) {
       { loc: '/', page: c.home, priority: '1.0', freq: 'weekly' },
       { loc: '/about-us', page: c.about, priority: '0.8', freq: 'monthly' },
       { loc: '/industries', page: c.industriesPage, priority: '0.7', freq: 'monthly' },
+      { loc: '/solutions', page: null, priority: '0.8', freq: 'monthly' },
       { loc: '/contact-us', page: c.contactPage, priority: '0.7', freq: 'yearly' },
       ...db.collections.services
         .filter((s) => s.published !== false)
@@ -123,6 +124,7 @@ ${body}
 
       if (route.kind === 'home') page = data['/site-api/content/home'] = db.content.home;
       else if (route.kind === 'about') page = data['/site-api/content/about'] = db.content.about;
+      else if (route.kind === 'solutions') page = ssr.SOLUTIONS_PAGE;
       else if (route.kind === 'contact') page = data['/site-api/content/contactPage'] = db.content.contactPage;
       else if (route.kind === 'industries') {
         page = data['/site-api/content/industriesPage'] = db.content.industriesPage;

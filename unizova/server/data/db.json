@@ -14,13 +14,13 @@
           "id": "c9587f3a-408d-45f4-9a9e-f5a4867c0dd4",
           "name": "Facebook",
           "icon": "facebook",
-          "url": "https://www.facebook.com/people/Unixweb/61575742286229/"
+          "url": "https://www.facebook.com/unizovatechnologies/"
         },
         {
           "id": "012d9b9e-6087-41e7-bdf7-61f88e5f1f95",
           "name": "Instagram",
           "icon": "instagram",
-          "url": "https://www.instagram.com/unix_web/"
+          "url": "https://www.instagram.com/unizova_tech"
         }
       ],
       "footerOfficeTitle": "Office",
@@ -84,7 +84,7 @@
         {
           "id": "ea08e813-6db7-4ca2-ace8-16e0df4fa688",
           "label": "Solutions",
-          "link": "#",
+          "link": "/solutions",
           "type": "link"
         },
         {
