@@ -3,10 +3,10 @@ import { useApi, useSeo, useTheme } from '../lib/hooks';
 import { Arrow, FormStatus, Loader, PageEffect, useForm } from '../components/ui';
 import NotFound from './NotFound';
 
-function ContactForm() {
-  const { bind, submit, status } = useForm({ firstName: '', lastName: '', email: '', phone: '', message: '' });
+export function ContactForm({ source = 'Contact page', message = '', className = 'wow fadeInUp' }) {
+  const { bind, submit, status } = useForm({ firstName: '', lastName: '', email: '', phone: '', message });
   return (
-    <form className="contact-form form-style-border wow fadeInUp" onSubmit={submit('/site-api/messages', { source: 'Contact page' })}>
+    <form className={`contact-form form-style-border ${className}`} onSubmit={submit('/site-api/messages', { source })}>
       <div className="row">
         <div className="col-md-6"><input type="text" className="form-control" placeholder="First Name*" required {...bind('firstName')} /></div>
         <div className="col-md-6"><input type="text" className="form-control" placeholder="Last Name*" required {...bind('lastName')} /></div>

@@ -48,15 +48,6 @@ export const SOLUTIONS = [
     features: ['Cafes & coffee shops', 'Bakeries', 'Fast order billing', 'Menu & sales reports'],
   },
   {
-    id: 'resort',
-    name: 'Resort',
-    title: 'Resort Website & Room Booking Software',
-    url: 'https://unizova.com/resort/',
-    description:
-      'A beautiful resort website with built-in room booking. Guests see your rooms, check availability and book online, while you manage bookings from one place.',
-    features: ['Resort website', 'Online room booking', 'Room availability', 'Booking management'],
-  },
-  {
     id: 'cms',
     name: 'BuildPro',
     title: 'Construction & Interior ERP',
@@ -64,6 +55,15 @@ export const SOLUTIONS = [
     description:
       'Run construction and interior projects end to end: sites, materials, labour, budgets and client billing, with a clear view of every project’s progress and cost.',
     features: ['Project tracking', 'Materials & stock', 'Labour & contractors', 'Budgets & billing'],
+  },
+  {
+    id: 'resort',
+    name: 'Resort',
+    title: 'Resort Website & Room Booking Software',
+    url: 'https://unizova.com/resort/',
+    description:
+      'A beautiful resort website with built-in room booking. Guests see your rooms, check availability and book online, while you manage bookings from one place.',
+    features: ['Resort website', 'Online room booking', 'Room availability', 'Booking management'],
   },
 ];
 
@@ -73,7 +73,7 @@ export const SOLUTIONS_PAGE = {
   banner: {
     title: 'Our Solutions',
     image: '/images/banner/inner-header/unix-web-solutions-webdesigning.jpg',
-    description: 'Ready-to-use software built by Unizova Technologies: Unizova One, HRMS, CRM, Billing, Cafe Billing, Resort Booking and a Construction ERP. Take a look at each one live.',
+    description: 'Ready-to-use software built by Unizova Technologies: Unizova One, HRMS, CRM, Billing, Cafe Billing, a Construction ERP and Resort Booking. Enquire for a live demo of any of them.',
   },
   seo: {
     title: 'Our Solutions: Unizova One, HRMS, CRM, Billing, Resort & Construction ERP | Unizova Technologies',
