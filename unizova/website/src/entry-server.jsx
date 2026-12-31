@@ -6,6 +6,7 @@ import App from './App';
 
 export { buildHead, headToHtml, routeInfo, safeJson } from './lib/seo';
 export { SOLUTIONS_PAGE } from './lib/solutions';
+export { PROJECTS_PAGE } from './lib/projects';
 
 export function render(url, data) {
   // Rendering consumes the cache entries, so render from a copy and send the original to the browser.

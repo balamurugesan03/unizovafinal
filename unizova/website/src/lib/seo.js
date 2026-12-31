@@ -7,6 +7,7 @@ export const STATIC_ROUTES = {
   '/': { kind: 'home', api: ['/site-api/content/home'] },
   '/about-us': { kind: 'about', api: ['/site-api/content/about'], crumb: 'About Us' },
   '/industries': { kind: 'industries', api: ['/site-api/content/industriesPage', '/site-api/collections/industries'], crumb: 'Industries' },
+  '/projects': { kind: 'projects', api: [], crumb: 'Our Works' },
   '/solutions': { kind: 'solutions', api: [], crumb: 'Solutions' },
   '/contact-us': { kind: 'contact', api: ['/site-api/content/contactPage'], crumb: 'Contact Us' },
 };

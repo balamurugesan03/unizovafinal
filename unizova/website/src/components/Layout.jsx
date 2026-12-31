@@ -8,8 +8,9 @@ import { getSocials } from '../lib/socials';
 function NavItems({ mobile }) {
   const { navigation = {} } = useSite();
   const { pathname } = useLocation();
-  // "Solutions" goes to its own page even if the saved menu still links it to "#".
-  const linkOf = (item) => (/^solutions$/i.test(item.label) && (!item.link || item.link === '#') ? '/solutions' : item.link);
+  // These items go to their own page even if the saved menu still links them to "#".
+  const pages = { solutions: '/solutions', 'our works': '/projects' };
+  const linkOf = (item) => (!item.link || item.link === '#' ? pages[item.label?.trim().toLowerCase()] || item.link : item.link);
   const isActive = (link) => link && link !== '#' && (link === '/' ? pathname === '/' : pathname.startsWith(link));
   const megaActive = (navigation.megaMenu || []).some((g) => g.links.some((l) => isActive(l.link)));
 

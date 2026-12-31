@@ -290,7 +290,7 @@ const navigation = {
     { id: id(), label: 'Home', link: '/', type: 'link' },
     { id: id(), label: 'About Us', link: '/about-us', type: 'link' },
     { id: id(), label: 'Services', link: '', type: 'mega' },
-    { id: id(), label: 'Our Works', link: '#', type: 'link' },
+    { id: id(), label: 'Our Works', link: '/projects', type: 'link' },
     { id: id(), label: 'Solutions', link: '/solutions', type: 'link' },
     { id: id(), label: 'Industries', link: '/industries', type: 'link' },
     { id: id(), label: 'Contact Us', link: '/contact-us', type: 'link' },
