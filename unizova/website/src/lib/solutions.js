@@ -65,6 +65,17 @@ export const SOLUTIONS = [
       'A beautiful resort website with built-in room booking. Guests see your rooms, check availability and book online, while you manage bookings from one place.',
     features: ['Resort website', 'Online room booking', 'Room availability', 'Booking management'],
   },
+  {
+    id: 'aitrading',
+    name: 'AI Trading',
+    title: 'AI Crypto Trading Software',
+    url: 'https://aitrading.unizova.com/',
+    // This app blocks being framed by any site, so show a screenshot instead of a live preview.
+    image: '/images/solutions/aitrading.jpg',
+    description:
+      'Crypto trading software with AI signals, risk controls, automated bots and backtesting, for exchanges such as Binance and Bybit. Try strategies in paper mode before going live. Trading involves risk and profits are not guaranteed.',
+    features: ['AI trading signals', 'Risk engine & kill switch', 'Paper & live bots', 'Strategy backtesting'],
+  },
 ];
 
 // Page content for the banner and for search engines.
@@ -73,11 +84,11 @@ export const SOLUTIONS_PAGE = {
   banner: {
     title: 'Our Solutions',
     image: '/images/banner/inner-header/unix-web-solutions-webdesigning.jpg',
-    description: 'Ready-to-use software built by Unizova Technologies: Unizova One, HRMS, CRM, Billing, Cafe Billing, a Construction ERP and Resort Booking. Enquire for a live demo of any of them.',
+    description: 'Ready-to-use software built by Unizova Technologies: Unizova One, HRMS, CRM, Billing, Cafe Billing, a Construction ERP, Resort Booking and AI Trading. Enquire for a live demo of any of them.',
   },
   seo: {
     title: 'Our Solutions: Unizova One, HRMS, CRM, Billing, Resort & Construction ERP | Unizova Technologies',
     description:
-      'Explore software built by Unizova Technologies: Unizova One for 30+ industries, HRMS for HR and payroll, CRM for sales, Billing for retail stores, Cafe Billing, Resort booking and BuildPro construction ERP.',
+      'Explore software built by Unizova Technologies: Unizova One for 30+ industries, HRMS for HR and payroll, CRM for sales, Billing for retail stores, Cafe Billing, Resort booking, BuildPro construction ERP and AI Trading.',
   },
 };

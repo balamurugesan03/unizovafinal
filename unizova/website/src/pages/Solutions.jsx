@@ -1,4 +1,5 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
+import { asset } from '../lib/api';
 import { useSeo, useTheme } from '../lib/hooks';
 import { SOLUTIONS, SOLUTIONS_PAGE } from '../lib/solutions';
 import { Arrow, ClientLogos, InnerBanner, PageEffect, SmartLink } from '../components/ui';
@@ -41,14 +42,15 @@ function LivePreview({ item, onEnquire }) {
         <div className="solution-url">{item.url.replace(/^https?:\/\//, '')}</div>
       </div>
       <div className="solution-screen" ref={boxRef}>
-        {!canFrame && (
+        {item.image && <img loading="lazy" src={asset(item.image)} alt={`${item.name} preview`} width={FRAME_W} height={FRAME_H} />}
+        {!item.image && !canFrame && (
           <div className="solution-placeholder">
             <strong>{item.name}</strong>
             <span>{item.title}</span>
           </div>
         )}
-        {canFrame && !loaded && <div className="solution-loading">Loading preview…</div>}
-        {canFrame && scale > 0 && (
+        {!item.image && canFrame && !loaded && <div className="solution-loading">Loading preview…</div>}
+        {!item.image && canFrame && scale > 0 && (
           <iframe
             src={frameSrc}
             title={`${item.name} preview`}
@@ -81,6 +83,7 @@ const CSS = `
   font-size: 12px; color: #6b7280; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .solution-screen { position: relative; aspect-ratio: ${FRAME_W} / ${FRAME_H}; overflow: hidden; background: #f9fafb; }
 .solution-screen iframe { position: absolute; top: 0; left: 0; border: 0; transform-origin: 0 0; pointer-events: none; }
+.solution-screen img { display: block; width: 100%; height: 100%; object-fit: cover; }
 .solution-placeholder { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center;
   gap: 6px; text-align: center; padding: 20px; color: #fff; background: linear-gradient(135deg, #23a455, #0f5132); }
 .solution-placeholder strong { font-size: 30px; }
